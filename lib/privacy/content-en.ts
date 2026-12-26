@@ -14,7 +14,7 @@ export const privacyEn: PrivacyDocument = {
   privacyChoicesLink: "Privacy choices & account requests",
   requestAccessLabel: "Submit a privacy request",
   intro: [
-    `This Privacy Policy explains how ${company} (“ProGo”, “we”, “us”) processes personal data when you use the ProGo website (progo.one), the ProGo logistics platform, the ProGo Driver mobile application, and related logistics, messaging, document and support services.`,
+    `This Privacy Policy explains how ${company} (“ProGo”, “we”, “us”) processes personal data when you use the ProGo website (progo.one), the ProGo logistics platform, the ProGo Driver and ProGo Dispatcher mobile applications, and related logistics, messaging, document and support services.`,
     "It is written for business users — transport companies, carriers, dispatchers, drivers, customers and other authorised participants — and for visitors of our public website.",
     "We do not sell personal data.",
   ],
@@ -43,7 +43,7 @@ export const privacyEn: PrivacyDocument = {
         "maps, live operational visibility and location-enabled features",
         "messaging, document exchange, alerts and notifications",
         "customer support and related communication",
-        "the ProGo Driver mobile application",
+        "the ProGo Driver and ProGo Dispatcher mobile applications",
       ],
     },
     {
@@ -82,7 +82,7 @@ export const privacyEn: PrivacyDocument = {
       title: "5. How we use personal data",
       paragraphs: ["We use personal data to:"],
       bullets: [
-        "provide and operate the ProGo website, platform and Driver app",
+        "provide and operate the ProGo website, platform and both mobile apps",
         "authenticate users and manage accounts",
         "display vehicles, jobs and operational statuses",
         "support transport planning and coordination",
@@ -104,7 +104,7 @@ export const privacyEn: PrivacyDocument = {
         "Where the GDPR applies, we rely on one or more of the following legal bases, depending on the processing activity:",
       ],
       bullets: [
-        "Performance of a contract — to provide the platform and Driver app features you or your organisation ordered",
+        "Performance of a contract — to provide the features you or your organisation ordered for the platform or either mobile app",
         "Steps prior to entering a contract — for example responding to demo or contact requests",
         "Compliance with legal obligations — where we must retain or disclose information under applicable law",
         "Legitimate interests — such as securing our services, preventing abuse, measuring essential website reliability, and improving the product in ways that do not override your rights",
@@ -132,7 +132,7 @@ export const privacyEn: PrivacyDocument = {
         "cloud hosting providers — currently Vercel for the public website and related serverless APIs",
         "email delivery providers — currently Resend for contact-form messages",
         "database / Redis providers used for view counters and abuse prevention (Vercel KV / Upstash when configured)",
-        "map and location service providers used by the ProGo platform or Driver app when those features are enabled",
+        "map and location service providers used by the ProGo platform or either mobile app when those features are enabled",
         "notification providers used to deliver alerts",
         "analytics and performance providers — Vercel Analytics and Vercel Speed Insights, loaded only after website analytics consent",
         "professional advisers and competent authorities where legally required",
@@ -247,7 +247,7 @@ export const privacyChoicesEn: PrivacyChoicesDocument = {
   requestAccessLabel: "Email a privacy request",
   intro: [
     "This page explains how you can exercise privacy rights related to ProGo, including access, correction, export and deletion requests.",
-    "It is intended as a clear User Privacy Choices page for website visitors, platform users and ProGo Driver app users.",
+    "It is intended as a clear User Privacy Choices page for website visitors, platform users and users of ProGo Driver and ProGo Dispatcher.",
   ],
   sections: [
     {

@@ -14,7 +14,7 @@ export const privacyPl: PrivacyDocument = {
   privacyChoicesLink: "Wybory prywatności i prośby o konto",
   requestAccessLabel: "Wyślij prośbę o prywatność",
   intro: [
-    `Niniejsza Polityka prywatności wyjaśnia, w jaki sposób ${company} („ProGo”, „my”) przetwarza dane osobowe podczas korzystania ze strony internetowej ProGo (progo.one), platformy logistycznej ProGo, aplikacji mobilnej ProGo Driver oraz powiązanych usług logistycznych, komunikacyjnych, dokumentów i wsparcia.`,
+    `Niniejsza Polityka prywatności wyjaśnia, w jaki sposób ${company} („ProGo”, „my”) przetwarza dane osobowe podczas korzystania ze strony internetowej ProGo (progo.one), platformy logistycznej ProGo, aplikacji mobilnych ProGo Driver i ProGo Dispatcher oraz powiązanych usług logistycznych, komunikacyjnych, dokumentów i wsparcia.`,
     "Dokument jest przeznaczony dla użytkowników biznesowych — firm transportowych, przewoźników, dyspozytorów, kierowców, klientów i innych uprawnionych uczestników — oraz dla odwiedzających naszą stronę publiczną.",
     "Nie sprzedajemy danych osobowych.",
   ],
@@ -41,7 +41,7 @@ export const privacyPl: PrivacyDocument = {
         "mapami, widocznością operacyjną na żywo i funkcjami lokalizacyjnymi",
         "wiadomościami, wymianą dokumentów, alertami i powiadomieniami",
         "wsparciem klienta i powiązaną komunikacją",
-        "aplikacją mobilną ProGo Driver",
+        "aplikacjami mobilnymi ProGo Driver i ProGo Dispatcher",
       ],
     },
     {
@@ -80,7 +80,7 @@ export const privacyPl: PrivacyDocument = {
       title: "5. Jak wykorzystujemy dane osobowe",
       paragraphs: ["Wykorzystujemy dane osobowe, aby:"],
       bullets: [
-        "świadczyć i obsługiwać stronę, platformę i aplikację Driver",
+        "świadczyć i obsługiwać stronę, platformę i obie aplikacje mobilne",
         "uwierzytelniać użytkowników i zarządzać kontami",
         "wyświetlać pojazdy, zlecenia i statusy operacyjne",
         "wspierać planowanie i koordynację transportu",
@@ -130,7 +130,7 @@ export const privacyPl: PrivacyDocument = {
         "dostawcy hostingu w chmurze — obecnie Vercel dla strony publicznej i powiązanych API",
         "dostawcy poczty e-mail — obecnie Resend dla formularza kontaktowego",
         "dostawcy bazy / Redis używani do liczników i ochrony przed nadużyciami (Vercel KV / Upstash, gdy skonfigurowane)",
-        "dostawcy map i lokalizacji używani przez platformę lub aplikację Driver, gdy funkcje są włączone",
+        "dostawcy map i lokalizacji używani przez platformę lub jedną z aplikacji mobilnych, gdy funkcje są włączone",
         "dostawcy powiadomień",
         "dostawcy analityki i wydajności — Vercel Analytics i Speed Insights, ładowane dopiero po zgodzie na analitykę",
         "doradcy zawodowi i organy właściwe, gdy wymaga tego prawo",
@@ -240,7 +240,7 @@ export const privacyChoicesPl: PrivacyChoicesDocument = {
   requestAccessLabel: "Wyślij e-mail z prośbą o prywatność",
   intro: [
     "Ta strona wyjaśnia, jak możesz skorzystać z praw dotyczących prywatności w ProGo, w tym dostępu, sprostowania, eksportu i usunięcia danych.",
-    "Jest to zwięzła strona User Privacy Choices dla odwiedzających stronę, użytkowników platformy i aplikacji ProGo Driver.",
+    "Jest to zwięzła strona User Privacy Choices dla odwiedzających stronę, użytkowników platformy oraz aplikacji ProGo Driver i ProGo Dispatcher.",
   ],
   sections: [
     {

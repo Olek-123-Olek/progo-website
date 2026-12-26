@@ -82,7 +82,7 @@ const ukPack: Pack = {
   privacyChoicesLink: "Вибір конфіденційності та запити щодо акаунта",
   requestAccessLabel: "Надіслати запит щодо приватності",
   intro: [
-    `Ця Політика конфіденційності пояснює, як ${company} («ProGo», «ми») обробляє персональні дані під час використання вебсайту ProGo (progo.one), логістичної платформи ProGo, мобільного додатку ProGo Driver та пов'язаних логістичних, комунікаційних, документних і сервісних послуг.`,
+    `Ця Політика конфіденційності пояснює, як ${company} («ProGo», «ми») обробляє персональні дані під час використання вебсайту ProGo (progo.one), логістичної платформи ProGo, мобільних застосунків ProGo Driver і ProGo Dispatcher та пов'язаних логістичних, комунікаційних, документних і сервісних послуг.`,
     "Документ призначений для бізнес-користувачів — перевізників, диспетчерів, водіїв, клієнтів та інших уповноважених учасників — а також для відвідувачів публічного сайту.",
     "Ми не продаємо персональні дані.",
   ],
@@ -132,7 +132,7 @@ const ukPack: Pack = {
     title: "Вибір конфіденційності",
     intro: [
       "Ця сторінка пояснює, як скористатися правами щодо доступу, виправлення, експорту та видалення даних у ProGo.",
-      "Це стисла сторінка User Privacy Choices для відвідувачів сайту, користувачів платформи та додатку ProGo Driver.",
+      "Це стисла сторінка User Privacy Choices для відвідувачів сайту, користувачів платформи та застосунків ProGo Driver і ProGo Dispatcher.",
     ],
     privacyPolicyLink: "Повна Політика конфіденційності",
     requestAccessLabel: "Написати email із запитом",
@@ -162,7 +162,7 @@ const dePack: Pack = {
   privacyChoicesLink: "Datenschutzoptionen & Kontenanfragen",
   requestAccessLabel: "Datenschutzanfrage senden",
   intro: [
-    `Diese Datenschutzerklärung erläutert, wie ${company} („ProGo“, „wir“) personenbezogene Daten verarbeitet, wenn Sie die ProGo-Website (progo.one), die ProGo-Logistikplattform, die ProGo-Driver-App und zugehörige Logistik-, Kommunikations-, Dokumenten- und Support-Dienste nutzen.`,
+    `Diese Datenschutzerklärung erläutert, wie ${company} („ProGo“, „wir“) personenbezogene Daten verarbeitet, wenn Sie die ProGo-Website (progo.one), die ProGo-Logistikplattform, die Apps ProGo Driver und ProGo Dispatcher sowie zugehörige Logistik-, Kommunikations-, Dokumenten- und Support-Dienste nutzen.`,
     "Sie richtet sich an Geschäftsnutzer — Speditionen, Transporteure, Disponenten, Fahrer, Kunden und andere autorisierte Teilnehmer — sowie an Besucher unserer öffentlichen Website.",
     "Wir verkaufen keine personenbezogenen Daten.",
   ],
@@ -212,7 +212,7 @@ const dePack: Pack = {
     title: "Datenschutzoptionen",
     intro: [
       "Auf dieser Seite erfahren Sie, wie Sie Auskunfts-, Berichtigungs-, Export- und Löschanfragen bei ProGo stellen können.",
-      "Sie dient als klare User-Privacy-Choices-Seite für Website-, Plattform- und ProGo-Driver-Nutzer.",
+      "Sie dient als klare User-Privacy-Choices-Seite für Website-, Plattform- und App-Nutzer (ProGo Driver und ProGo Dispatcher).",
     ],
     privacyPolicyLink: "Vollständige Datenschutzerklärung",
     requestAccessLabel: "Datenschutzanfrage per E-Mail",
@@ -242,7 +242,7 @@ const frPack: Pack = {
   privacyChoicesLink: "Choix de confidentialité et demandes de compte",
   requestAccessLabel: "Envoyer une demande de confidentialité",
   intro: [
-    `La présente Politique de confidentialité explique comment ${company} (« ProGo », « nous ») traite les données personnelles lorsque vous utilisez le site ProGo (progo.one), la plateforme logistique ProGo, l'application mobile ProGo Driver et les services associés.`,
+    `La présente Politique de confidentialité explique comment ${company} (« ProGo », « nous ») traite les données personnelles lorsque vous utilisez le site ProGo (progo.one), la plateforme logistique ProGo, les applications mobiles ProGo Driver et ProGo Dispatcher et les services associés.`,
     "Elle s'adresse aux utilisateurs professionnels — transporteurs, dispatchers, chauffeurs, clients et autres participants autorisés — ainsi qu'aux visiteurs du site public.",
     "Nous ne vendons pas de données personnelles.",
   ],
@@ -292,7 +292,7 @@ const frPack: Pack = {
     title: "Choix de confidentialité",
     intro: [
       "Cette page explique comment exercer vos droits d'accès, de rectification, d'export et de suppression auprès de ProGo.",
-      "Elle sert de page User Privacy Choices claire pour le site, la plateforme et l'application ProGo Driver.",
+      "Elle sert de page User Privacy Choices claire pour le site, la plateforme et les applications ProGo Driver et ProGo Dispatcher.",
     ],
     privacyPolicyLink: "Politique de confidentialité complète",
     requestAccessLabel: "Envoyer une demande par e-mail",
@@ -322,7 +322,7 @@ const itPack: Pack = {
   privacyChoicesLink: "Scelte sulla privacy e richieste account",
   requestAccessLabel: "Invia una richiesta privacy",
   intro: [
-    `La presente Informativa sulla privacy spiega come ${company} («ProGo», «noi») tratta i dati personali quando utilizzi il sito ProGo (progo.one), la piattaforma logistica ProGo, l'app ProGo Driver e i servizi correlati.`,
+    `La presente Informativa sulla privacy spiega come ${company} («ProGo», «noi») tratta i dati personali quando utilizzi il sito ProGo (progo.one), la piattaforma logistica ProGo, le app ProGo Driver e ProGo Dispatcher e i servizi correlati.`,
     "È destinata a utenti business — vettori, dispatcher, autisti, clienti e altri partecipanti autorizzati — e ai visitatori del sito pubblico.",
     "Non vendiamo dati personali.",
   ],
@@ -372,7 +372,7 @@ const itPack: Pack = {
     title: "Scelte sulla privacy",
     intro: [
       "Questa pagina spiega come esercitare i diritti di accesso, rettifica, esportazione e cancellazione presso ProGo.",
-      "È pensata come pagina User Privacy Choices per sito, piattaforma e app ProGo Driver.",
+      "È pensata come pagina User Privacy Choices per sito, piattaforma e app ProGo Driver e ProGo Dispatcher.",
     ],
     privacyPolicyLink: "Informativa sulla privacy completa",
     requestAccessLabel: "Invia richiesta via email",
@@ -392,7 +392,56 @@ const itPack: Pack = {
   },
 };
 
+// Insert after translation so existing section title indexes stay aligned.
+const dispatcherParagraphs: Record<Locale, string[]> = {
+  en: [
+    "We use your account, company and role to control access to jobs and vehicles. We share assignments, statuses, messages, photos and transport documents (including CMRs) with authorised participants according to their access rights.",
+    "A vehicle marker can show a planned stop. Authorised users set its position manually using a city, postal code or coordinates. Dispatcher does not use your phone’s GPS to track vehicles. Mapbox provides maps. When you use fleet place search, Photon (Komoot) receives the search text you type.",
+    "We use Google Firebase for sign-in, data synchronisation and file storage. If you enable push notifications, Expo and the device’s delivery service (Google or Apple) process notification tokens and alert data to deliver updates."
+  ],
+  uk: [
+    "Обліковий запис, компанія та роль визначають ваш доступ до робіт і автомобілів. Уповноважені учасники відповідно до своїх прав бачать призначення, статуси, повідомлення, фотографії та транспортні документи, зокрема накладні CMR.",
+    "Маркер автомобіля може позначати заплановану зупинку. Уповноважені користувачі вручну задають позицію за містом, поштовим індексом або координатами. Dispatcher не використовує GPS вашого телефона для відстеження автомобілів. Карти надає Mapbox. Під час пошуку місця в автопарку введений текст отримує Photon (Komoot).",
+    "Для входу, синхронізації даних і зберігання файлів ми використовуємо Google Firebase. Якщо ви ввімкнете push-сповіщення, Expo та служба доставки пристрою (Google або Apple) оброблятимуть токени й дані сповіщень для їх доставки."
+  ],
+  pl: [
+    "Konto, firma i rola określają dostęp do zleceń i pojazdów. Zgodnie z uprawnieniami uczestnicy mają dostęp do przydziałów, statusów, wiadomości, zdjęć i dokumentów transportowych, w tym listów CMR.",
+    "Znacznik pojazdu może wskazywać planowany postój. Uprawnieni użytkownicy ręcznie podają miasto, kod pocztowy lub współrzędne. Dispatcher nie korzysta z GPS telefonu do śledzenia pojazdów. Mapy dostarcza Mapbox. Podczas wyszukiwania miejsca w module floty wpisany tekst trafia do Photon (Komoot).",
+    "Korzystamy z Google Firebase do logowania, synchronizacji danych i przechowywania plików. Po włączeniu powiadomień push Expo i dostawca usługi na urządzeniu (Google lub Apple) przetwarzają tokeny i dane powiadomień w celu ich dostarczenia."
+  ],
+  de: [
+    "Konto, Unternehmen und Rolle bestimmen den Zugriff auf Aufträge und Fahrzeuge. Berechtigte Beteiligte sehen je nach Zugriffsrecht Zuweisungen, Statusmeldungen, Nachrichten, Fotos und Transportdokumente einschließlich CMR-Frachtbriefen.",
+    "Eine Fahrzeugmarkierung kann einen geplanten Halt anzeigen. Berechtigte Personen geben Ort, Postleitzahl oder Koordinaten manuell ein. Dispatcher nutzt das GPS Ihres Telefons nicht zur Fahrzeugverfolgung. Mapbox stellt Karten bereit. Bei der Ortssuche in der Flottenverwaltung erhält Photon (Komoot) den eingegebenen Suchtext.",
+    "Wir nutzen Google Firebase für Anmeldung, Datensynchronisierung und Dateispeicherung. Wenn Sie Push-Mitteilungen aktivieren, verarbeiten Expo und der Zustelldienst Ihres Geräts (Google oder Apple) die dafür erforderlichen Tokens und Benachrichtigungsdaten."
+  ],
+  fr: [
+    "Votre compte, votre entreprise et votre rôle déterminent vos accès aux missions et aux véhicules. Les participants autorisés peuvent consulter les affectations, les statuts, les messages, les photos et les documents de transport, dont les lettres de voiture CMR, selon leurs droits.",
+    "Le repère d’un véhicule peut indiquer un arrêt prévu. Les utilisateurs habilités saisissent manuellement une ville, un code postal ou des coordonnées. Dispatcher n’utilise pas le GPS de votre téléphone pour suivre les véhicules. Mapbox fournit les cartes. Lors de la recherche d’un lieu dans la gestion de flotte, Photon (Komoot) reçoit le texte saisi.",
+    "Nous utilisons Google Firebase pour la connexion, la synchronisation des données et le stockage des fichiers. Si vous activez les notifications push, Expo et le service de votre appareil (Google ou Apple) traitent les jetons et les données de notification pour assurer leur livraison."
+  ],
+  it: [
+    "Il tuo account, la tua azienda e il tuo ruolo determinano l’accesso agli incarichi e ai veicoli. In base ai propri permessi, i partecipanti autorizzati possono vedere assegnazioni, stati, messaggi, foto e documenti di trasporto, comprese le lettere di vettura CMR.",
+    "Il segnaposto di un veicolo può indicare una sosta prevista. Gli utenti autorizzati impostano manualmente la posizione tramite città, codice postale o coordinate. Dispatcher non usa il GPS del telefono per tracciare i veicoli. Mapbox fornisce le mappe. Quando cerchi un luogo nella gestione della flotta, Photon (Komoot) riceve il testo digitato.",
+    "Usiamo Google Firebase per l’accesso, la sincronizzazione dei dati e l’archiviazione dei file. Se attivi le notifiche push, Expo e il servizio del dispositivo (Google o Apple) elaborano i token e i dati delle notifiche per recapitarle."
+  ]
+};
+
 export function getPrivacyDocument(locale: Locale): PrivacyDocument {
+  const doc = getBasePrivacyDocument(locale);
+  const dispatcher: PrivacySection = {
+    id: "progo-dispatcher",
+    title: "2.1 ProGo Dispatcher",
+    paragraphs: dispatcherParagraphs[locale] ?? dispatcherParagraphs.en,
+  };
+  return {
+    ...doc,
+    sections: doc.sections.flatMap(section =>
+      section.id === "scope" ? [section, dispatcher] : [section]
+    ),
+  };
+}
+
+function getBasePrivacyDocument(locale: Locale): PrivacyDocument {
   if (locale === "pl") return privacyPl;
   if (locale === "en") return privacyEn;
   if (locale === "uk") return applyPack(privacyEn, ukPack);

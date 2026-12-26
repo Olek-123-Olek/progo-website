@@ -19,7 +19,7 @@ export const LEGAL = {
     process.env.DATA_PROTECTION_EMAIL?.trim() || "admin@progo.one",
 
   /** ISO date shown as "Last updated" on privacy pages. */
-  privacyLastUpdated: "2026-08-02",
+  privacyLastUpdated: "2026-12-27",
 
   /** Canonical public URLs for App Store Connect. */
   privacyPath: "/privacy",
