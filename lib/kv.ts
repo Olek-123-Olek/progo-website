@@ -2,6 +2,11 @@ import { createClient, type VercelKV } from "@vercel/kv";
 
 let kvClient: VercelKV | null | undefined;
 
+// Preview shares the KV connection, but must never increment the live counters.
+export function kvKey(suffix: string): string {
+  return (process.env.VERCEL_ENV === "preview" ? "progo:preview:" : "progo:") + suffix;
+}
+
 export function getKvClient(): VercelKV | null {
   if (kvClient !== undefined) return kvClient;
 

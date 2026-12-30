@@ -1,4 +1,4 @@
-import { getKvClient } from "@/lib/kv";
+import { getKvClient, kvKey } from "@/lib/kv";
 import { promises as fs } from "node:fs";
 import path from "node:path";
 import { randomUUID } from "node:crypto";
@@ -70,15 +70,15 @@ let localQueue = Promise.resolve();
 export async function viewStats(day: string, id?: string) {
   const kv = getKvClient();
   if (!kv) {
-    if (process.env.VERCEL) throw new Error("KV unavailable");
+    if (process.env.VERCEL || process.env.VERCEL_ENV === "preview") throw new Error("KV unavailable");
     const result = localQueue.then(() => localStats(day, id));
     localQueue = result.then(() => undefined, () => undefined);
     return result;
   }
-  const keys = ["progo:views:day:" + day, "progo:views:month:" + day.slice(0, 7)];
+  const keys = [kvKey("views:day:" + day), kvKey("views:month:" + day.slice(0, 7))];
   if (id) {
     const [today, month] = await kv.eval<[], [number, number]>(countOnce, [
-      ...keys, "progo:views:seen:" + day + ":" + id,
+      ...keys, kvKey("views:seen:" + day + ":" + id),
     ], []);
     return stats(day, today, month);
   }

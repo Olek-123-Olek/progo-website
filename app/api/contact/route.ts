@@ -1,4 +1,4 @@
-import { peekRateLimit, recordRateLimitHit } from "@/lib/kv";
+import { kvKey, peekRateLimit, recordRateLimitHit } from "@/lib/kv";
 import { sendContactEmail, validateContactPayload } from "@/lib/contact";
 
 export const dynamic = "force-dynamic";
@@ -25,7 +25,7 @@ export async function POST(request: Request) {
     }
 
     const ip = clientIp(request);
-    const rateKey = `progo:contact:v2:${ip}`;
+    const rateKey = kvKey(`contact:v2:${ip}`);
     const allowed = await peekRateLimit(rateKey, 15);
     if (!allowed) {
       return Response.json({ ok: false, error: "rate_limit" }, { status: 429 });
