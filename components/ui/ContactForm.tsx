@@ -58,7 +58,10 @@ function ContactFormFields({
   intent: ContactIntent;
   access?: AccessT;
 }) {
-  const t = useTranslations("contact.form");
+  const shared = useTranslations("contact.form");
+  const home = useTranslations("contact.homeForm");
+  const t = (key: string) =>
+    intent === "contact" && home.has(key) ? home(key) : shared(key);
   const locale = useLocale();
   const [status, setStatus] = useState<FormStatus>("idle");
   const [errorKey, setErrorKey] = useState<string | null>(null);

@@ -1,3 +1,4 @@
+import { MotionVisibility } from "@/components/ui/MotionVisibility";
 import type { Metadata } from "next";
 import { ConsentAndAnalytics } from "@/components/analytics/ConsentAndAnalytics";
 import { SiteBackdrop } from "@/components/ui/SiteBackdrop";
@@ -6,7 +7,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 import { notFound } from "next/navigation";
 import { Geist, Geist_Mono } from "next/font/google";
 import { routing, type Locale } from "@/i18n/routing";
-import { localeAlternates } from "@/lib/metadata";
+import { localeAlternates, openGraphLocale, socialImage } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site";
 import "../globals.css";
 
@@ -32,22 +33,26 @@ export async function generateMetadata({
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "meta" });
 
+  const image = socialImage(locale, "home");
+
   return {
     metadataBase: new URL(SITE_URL),
     title: t("title"),
     description: t("description"),
     openGraph: {
-      title: t("title"),
+      locale: openGraphLocale(locale),
+      images: [image],
+      title: `ProGo — ${t("ogTitle")}`,
       description: t("ogDescription"),
       type: "website",
-      locale: locale === "uk" ? "uk_UA" : `${locale}_${locale.toUpperCase()}`,
       siteName: "ProGo",
       url: `${SITE_URL}/${locale}`,
     },
     alternates: localeAlternates(locale),
     twitter: {
+      images: [image],
       card: "summary_large_image",
-      title: t("title"),
+      title: `ProGo — ${t("ogTitle")}`,
       description: t("ogDescription"),
     },
     robots: { index: true, follow: true },
@@ -77,6 +82,7 @@ export default async function LocaleLayout({
         suppressHydrationWarning
       >
         <NextIntlClientProvider messages={messages}>
+          <MotionVisibility />
           <SiteBackdrop />
           <div className="relative z-10">
             {children}

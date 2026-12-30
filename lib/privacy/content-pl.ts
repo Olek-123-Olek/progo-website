@@ -38,7 +38,7 @@ export const privacyPl: PrivacyDocument = {
         "stroną marketingową ProGo i formularzami kontaktowymi",
         "kontami i uwierzytelnianiem na platformie ProGo",
         "planowaniem logistycznym, zarządzaniem flotą i zleceniami",
-        "mapami, widocznością operacyjną na żywo i funkcjami lokalizacyjnymi",
+        "mapami, planowanymi postojami i usługą GPS przewoźnika",
         "wiadomościami, wymianą dokumentów, alertami i powiadomieniami",
         "wsparciem klienta i powiązaną komunikacją",
         "aplikacjami mobilnymi ProGo Driver i ProGo Dispatcher",
@@ -55,12 +55,12 @@ export const privacyPl: PrivacyDocument = {
         "Informacje o firmie i profilu biznesowym",
         "Dane pojazdów: numer rejestracyjny, typ, wymiary, ładowność i status operacyjny",
         "Przypisania kierowców i dyspozytorów",
-        "Dane lokalizacji precyzyjnej lub przybliżonej, gdy są włączone",
-        "Współrzędne GPS, znaczniki czasu i dane ruchu, gdy są włączone",
+        "Miejscowości, kody pocztowe i współrzędne wpisane dla postojów",
+        "Informacje o usłudze GPS wskazanej przez przewoźnika dla pojazdu",
         "Informacje o zleceniach: miejsca załadunku i rozładunku, daty, godziny, referencje i statusy",
         "Wiadomości, treść czatu, przesłane dokumenty, zdjęcia i pliki",
         "Dane urządzenia i techniczne: adres IP, przeglądarka, typ urządzenia, system, wersja aplikacji, awarie i diagnostyka",
-        "Prośby o wsparcie i dane z formularza kontaktowego",
+        "Zgłoszenia do pomocy technicznej i dane formularza (imię i nazwisko, e-mail, firma, rola, wiadomość, język)",
         "Tokeny powiadomień",
         "Logi uwierzytelniania i bezpieczeństwa, w tym metadane ograniczania zapytań na podstawie IP",
       ],
@@ -69,10 +69,10 @@ export const privacyPl: PrivacyDocument = {
       id: "location-data",
       title: "4. Dane lokalizacji",
       paragraphs: [
-        "Dostęp do lokalizacji jest proszony, aby ProGo mógł wspierać operacje logistyczne na żywo — widoczność pojazdów, postęp trasy, szacowany czas przyjazdu, koordynację między dyspozytorami a kierowcami oraz bezpieczeństwo operacyjne.",
-        "To, czy lokalizacja jest zbierana tylko na pierwszym planie, czy także w tle, zależy od uprawnień urządzenia i funkcji włączonych dla Twojej organizacji. Nie twierdzimy, że przetwarzamy lokalizację w tle, jeśli ustawienia urządzenia i konfiguracja aplikacji ProGo Driver na to nie pozwalają.",
-        "Możesz wyłączyć uprawnienie lokalizacji w ustawieniach urządzenia. Wyłączenie lokalizacji może ograniczyć kluczowe funkcje logistyczne.",
-        "Dane lokalizacji są udostępniane wyłącznie uprawnionym uczestnikom danej operacji oraz dostawcom usług pomagającym w mapach, hostingu i komunikacji.",
+        "ProGo nie oferuje własnej usługi śledzenia pojazdów przez GPS w czasie rzeczywistym. Przewoźnik może przypisać do konkretnego pojazdu własny system GPS i sprawdzać w nim położenie pojazdu online.",
+        "Zbieranie współrzędnych i dostęp do nich w tym systemie zależą od ustawień przewoźnika i warunków dostawcy GPS. Dostęp do zlecenia w ProGo nie daje automatycznie dostępu do GPS przewoźnika.",
+        "Znacznik na mapie może oznaczać planowany postój. Kierowca aktualizuje status przewozu i dodaje zdjęcia oraz dokumenty. Zespół i klient widzą zmiany i przewidywany czas przyjazdu (ETA) zgodnie z uprawnieniami. Te informacje nie potwierdzają bieżącej pozycji pojazdu.",
+        "Informacje o miejscach związanych z przewozem udostępniamy wyłącznie uprawnionym uczestnikom i w razie potrzeby dostawcom map, hostingu i usług komunikacyjnych.",
       ],
     },
     {
@@ -84,7 +84,7 @@ export const privacyPl: PrivacyDocument = {
         "uwierzytelniać użytkowników i zarządzać kontami",
         "wyświetlać pojazdy, zlecenia i statusy operacyjne",
         "wspierać planowanie i koordynację transportu",
-        "umożliwiać widoczność lokalizacji i statusu, gdy jest to dozwolone",
+        "pokazywać planowane postoje i przewidywany czas przyjazdu",
         "umożliwiać komunikację między uprawnionymi użytkownikami",
         "wspierać wymianę dokumentów",
         "wysyłać powiadomienia i alerty",
@@ -130,7 +130,7 @@ export const privacyPl: PrivacyDocument = {
         "dostawcy hostingu w chmurze — obecnie Vercel dla strony publicznej i powiązanych API",
         "dostawcy poczty e-mail — obecnie Resend dla formularza kontaktowego",
         "dostawcy bazy / Redis używani do liczników i ochrony przed nadużyciami (Vercel KV / Upstash, gdy skonfigurowane)",
-        "dostawcy map i lokalizacji używani przez platformę lub jedną z aplikacji mobilnych, gdy funkcje są włączone",
+        "dostawcy map i wyszukiwania miejsc przy korzystaniu z tych funkcji",
         "dostawcy powiadomień",
         "dostawcy analityki i wydajności — Vercel Analytics i Speed Insights, ładowane dopiero po zgodzie na analitykę",
         "doradcy zawodowi i organy właściwe, gdy wymaga tego prawo",
@@ -188,7 +188,8 @@ export const privacyPl: PrivacyDocument = {
       paragraphs: [
         "Możesz poprosić o usunięcie konta, dostęp do danych, sprostowanie, usunięcie przesłanych treści lub wycofanie opcjonalnej zgody, pisząc do nas e-mailem.",
         `Wyślij prośbę na ${email} z tematem „Privacy Request” lub użyj dedykowanego linku na tej stronie. Możemy poprosić o weryfikację tożsamości, a w przypadku konta firmowego — skoordynować sprawę z Twoją organizacją.`,
-        "Dostępna jest także zwięzła strona Privacy Choices przeznaczona m.in. do App Store.",
+        "Jeśli Twoim kontem zarządza firma, niektóre wnioski o usunięcie lub sprostowanie danych może najpierw rozpatrywać ta firma.",
+        "Skrócona instrukcja dla użytkowników, w tym użytkowników App Store, znajduje się na stronie „Wybory prywatności”.",
       ],
     },
     {
@@ -197,8 +198,8 @@ export const privacyPl: PrivacyDocument = {
       paragraphs: ["Na stronie ProGo wykorzystujemy:"],
       bullets: [
         "technologie niezbędne do działania strony i zapamiętania wyboru cookies (localStorage: progo-cookie-consent)",
-        "session storage dla licznika wyświetleń, aby ta sama przeglądarka nie była liczona wielokrotnie tego samego dnia",
-        "Vercel Analytics i Speed Insights dopiero po akceptacji analityki w banerze",
+        "Licznik zapisuje w localStorage datę oraz losowy identyfikator do czasu potwierdzenia wizyty. Wpis jest zastępowany przy kolejnej wizycie w innym dniu według czasu warszawskiego. Serwer przechowuje znacznik zapobiegający duplikatom do 26 godzin. Jedna wizyta na przeglądarkę dziennie. Wynik miesięczny to suma wizyt dziennych.",
+        "Vercel Analytics i Vercel Speed Insights działają tylko za Twoją zgodą. Możesz ją wyrazić w banerze plików cookie lub na stronie „Wybory prywatności”. Na tej stronie możesz też wycofać zgodę.",
         "obsługę adresu IP po stronie serwera w celu ograniczania zapytań formularza kontaktowego, gdy Redis/KV jest skonfigurowany",
       ],
     },
@@ -240,7 +241,7 @@ export const privacyChoicesPl: PrivacyChoicesDocument = {
   requestAccessLabel: "Wyślij e-mail z prośbą o prywatność",
   intro: [
     "Ta strona wyjaśnia, jak możesz skorzystać z praw dotyczących prywatności w ProGo, w tym dostępu, sprostowania, eksportu i usunięcia danych.",
-    "Jest to zwięzła strona User Privacy Choices dla odwiedzających stronę, użytkowników platformy oraz aplikacji ProGo Driver i ProGo Dispatcher.",
+    "Ta strona jest przeznaczona dla odwiedzających witrynę oraz użytkowników platformy i aplikacji ProGo Driver i ProGo Dispatcher.",
   ],
   sections: [
     {
@@ -268,14 +269,14 @@ export const privacyChoicesPl: PrivacyChoicesDocument = {
       id: "website-choices",
       title: "Wybory analityki na stronie",
       paragraphs: [
-        "Na progo.one możesz zaakceptować analitykę lub kontynuować tylko z niezbędnymi cookies poprzez baner. Wybór jest przechowywany lokalnie w przeglądarce.",
+        "W banerze plików cookie lub na tej stronie możesz zezwolić na analitykę albo wybrać tylko niezbędne technologie. Aby zmienić wybór lub wycofać zgodę, użyj przełącznika i zapisz ustawienia. Wybór dotyczy tej przeglądarki.",
       ],
     },
     {
       id: "location-choices",
       title: "Uprawnienia lokalizacji",
       paragraphs: [
-        "Dostęp do lokalizacji w aplikacji ProGo Driver kontrolujesz w ustawieniach urządzenia. Wyłączenie lokalizacji może ograniczyć funkcje logistyczne na żywo.",
+        "ProGo nie świadczy własnej usługi śledzenia GPS. Przewoźnik może podłączyć swój GPS do pojazdu. W sprawie dostępu do pozycji pojazdu skontaktuj się z przewoźnikiem lub dostawcą GPS. Uprawnienia aplikacji do lokalizacji możesz sprawdzić i zmienić w ustawieniach urządzenia.",
       ],
     },
     {

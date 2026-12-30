@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { StartAccess } from "@/components/sections/StartAccess";
 import { type Locale } from "@/i18n/routing";
-import { localeAlternates } from "@/lib/metadata";
+import { localeAlternates, openGraphLocale, socialImage } from "@/lib/metadata";
 import { SITE_URL } from "@/lib/site";
 
 export async function generateMetadata({
@@ -15,12 +15,16 @@ export async function generateMetadata({
   const title = t("metaTitle");
   const description = t("metaDescription");
 
+  const image = socialImage(locale, "start");
+
   return {
     title,
     description,
     robots: { index: true, follow: true },
     alternates: localeAlternates(locale, "start"),
     openGraph: {
+      locale: openGraphLocale(locale),
+      images: [image],
       title,
       description,
       type: "website",
@@ -28,7 +32,8 @@ export async function generateMetadata({
       siteName: "ProGo",
     },
     twitter: {
-      card: "summary",
+      images: [image],
+      card: "summary_large_image",
       title,
       description,
     },

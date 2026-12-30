@@ -1,7 +1,7 @@
 export const CONTACT_EMAIL = "admin@progo.one";
 
 export const LINKS = {
-  platform: process.env.NEXT_PUBLIC_PLATFORM_URL ?? "https://progo-davos.vercel.app/login",
+  platform: process.env.NEXT_PUBLIC_PLATFORM_URL ?? "https://app.progo.one/login",
   /** Internal path — use with next-intl Link / Button (not external). */
   startAccess: "/start",
   facebook:
@@ -11,9 +11,14 @@ export const LINKS = {
 } as const;
 
 export const NAV_ITEMS = [
-  { key: "problem", href: "#problem" },
-  { key: "whyProgo", href: "#why-progo" },
+  { key: "whyProgo", href: "#progo-principles" },
+  { key: "logistics", href: "#problem" },
+  { key: "ourSolution", href: "#why-progo" },
+  { key: "ecosystem", href: "#solution" },
   { key: "howItWorks", href: "#how-it-works" },
+] as const;
+
+export const MAIN_NAV_ITEMS = [
   { key: "features", href: "#features" },
   { key: "pricing", href: "#pricing" },
   { key: "faq", href: "#faq" },
@@ -52,16 +57,13 @@ export const FEATURE_KEYS = [
 ] as const;
 
 export const PRICING_TIERS = [
-  { key: "tier1", price: "75", highlight: false },
-  { key: "tier2", price: "150", highlight: true },
-  { key: "tier3", price: "225", highlight: false },
-  { key: "tier4", price: "300", highlight: false },
-] as const;
-
-export const BILLING_OPTIONS = [
-  { id: "monthly" as const, multiplier: 1 },
-  { id: "semiannual" as const, multiplier: 0.9 },
-  { id: "yearly" as const, multiplier: 0.8 },
+  { name: "START", min: 1, price: 129, staff: 2 },
+  { name: "BUSINESS", min: 6, price: 199, staff: 3 },
+  { name: "PROFESSIONAL", min: 16, price: 349, staff: 5 },
+  { name: "FLEET", min: 31, price: 499, staff: 7 },
+  { name: "ENTERPRISE", min: 51, price: 799, staff: 13 },
+  { name: "CORPORATE", min: 101, price: 1499, staff: 35 },
+  { name: "CUSTOM", min: 201, price: null, staff: null },
 ] as const;
 
 export const HOW_IT_WORKS_STEPS = [1, 2, 3, 4] as const;

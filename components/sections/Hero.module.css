@@ -1,0 +1,62 @@
+.route {
+  display: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .robot, .fleet, .docs {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .fleet, .docs {
+    transition: translate 250ms ease, box-shadow 250ms ease;
+  }
+
+  .fleet {
+    --lift: -7px;
+    animation-duration: 5s;
+  }
+
+  .docs {
+    --lift: -6px;
+    animation-duration: 7s;
+    animation-delay: -3.5s;
+  }
+
+  .shadow {
+    animation: soften 6s ease-in-out infinite;
+  }
+
+  .orbit {
+    transform-origin: center;
+    animation: rotate 90s linear infinite;
+  }
+
+  .route {
+    display: inline;
+    stroke-dasharray: 0.1 249.9;
+    animation: travel 16s linear infinite;
+  }
+
+  @media (hover: hover) {
+    .fleet:hover, .docs:hover {
+      translate: 0 -3px;
+      box-shadow: 0 15px 32px #195f9d33;
+    }
+  }
+}
+
+@keyframes float {
+  50% { transform: translateY(var(--lift, -5px)); }
+}
+
+@keyframes soften {
+  50% { transform: scaleX(0.92); opacity: 0.74; }
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes travel {
+  to { stroke-dashoffset: -1000; }
+}

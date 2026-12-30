@@ -1,137 +1,87 @@
 import { getKvClient } from "@/lib/kv";
-import { promises as fs } from "fs";
-import path from "path";
+import { promises as fs } from "node:fs";
+import path from "node:path";
+import { randomUUID } from "node:crypto";
 
 const DATA_FILE = path.join(process.cwd(), "data", "pageviews.json");
-const TIME_ZONE = "Europe/Warsaw";
+const calendar = new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Warsaw" });
 
-export type ViewStats = {
-  today: number;
-  month: number;
-};
+export function dayKey() {
+  return calendar.format(new Date());
+}
 
 type StoredData = {
   days: Record<string, number>;
   months: Record<string, number>;
+  visits?: { day: string; ids: Record<string, boolean> };
 };
 
-function dayKey(date = new Date()): string {
-  return date.toLocaleDateString("en-CA", { timeZone: TIME_ZONE });
+// Redis serializes scripts. Validate before writing: an error inside a script
+// does not roll back earlier commands. Keep the existing aggregate keys.
+const countOnce = `
+local function total(key)
+  local value = redis.call('GET', key) or '0'
+  if not string.match(value, '^%d+$') then error('Invalid counter') end
+  return tonumber(value)
+end
+local today = total(KEYS[1])
+local month = total(KEYS[2])
+if redis.call('EXISTS', KEYS[3]) == 0 then
+  today = today + 1
+  month = month + 1
+  redis.call('MSET', KEYS[1], string.format("%.0f", today), KEYS[2], string.format("%.0f", month), KEYS[3], 1)
+  redis.call('EXPIRE', KEYS[3], 93600)
+end
+return {today, month}
+`;
+
+function stats(day: string, today: number, month: number) {
+  if (!Number.isSafeInteger(today) || !Number.isSafeInteger(month) || today < 0 || month < 0) {
+    throw new Error("Invalid view totals");
+  }
+  return { day, today, month };
 }
 
-function monthKey(date = new Date()): string {
-  return dayKey(date).slice(0, 7);
-}
-
-function dayStorageKey(date = new Date()) {
-  return `progo:views:day:${dayKey(date)}`;
-}
-
-function monthStorageKey(date = new Date()) {
-  return `progo:views:month:${monthKey(date)}`;
-}
-
-async function readLocalData(): Promise<StoredData> {
+async function localStats(day: string, id?: string) {
+  let data: StoredData;
   try {
-    const raw = await fs.readFile(DATA_FILE, "utf8");
-    const parsed = JSON.parse(raw) as StoredData;
-    return {
-      days: parsed.days ?? {},
-      months: parsed.months ?? {},
-    };
-  } catch {
-    return { days: {}, months: {} };
+    data = JSON.parse(await fs.readFile(DATA_FILE, "utf8"));
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code !== "ENOENT") throw error;
+    data = { days: {}, months: {} };
   }
-}
-
-async function writeLocalData(data: StoredData): Promise<void> {
+  const month = day.slice(0, 7);
+  const current = stats(day, data.days[day] ?? 0, data.months[month] ?? 0);
+  if (!id) return current;
+  if (data.visits?.day !== day) data.visits = { day, ids: {} };
+  if (data.visits.ids[id]) return current;
+  data.visits.ids[id] = true;
+  data.days[day] = current.today + 1;
+  data.months[month] = current.month + 1;
   await fs.mkdir(path.dirname(DATA_FILE), { recursive: true });
-  await fs.writeFile(DATA_FILE, JSON.stringify(data, null, 2));
+  const temp = DATA_FILE + "." + randomUUID() + ".tmp";
+  await fs.writeFile(temp, JSON.stringify(data, null, 2));
+  await fs.rename(temp, DATA_FILE);
+  return stats(day, data.days[day], data.months[month]);
 }
 
-async function readKvStats(): Promise<ViewStats> {
+// Serialize read-modify-write for the single local development server.
+let localQueue = Promise.resolve();
+export async function viewStats(day: string, id?: string) {
   const kv = getKvClient();
-  if (!kv) throw new Error("KV not configured");
-
-  const [today, month] = await Promise.all([
-    kv.get<number>(dayStorageKey()),
-    kv.get<number>(monthStorageKey()),
-  ]);
-
-  return { today: today ?? 0, month: month ?? 0 };
-}
-
-async function incrementKvStats(): Promise<ViewStats> {
-  const kv = getKvClient();
-  if (!kv) throw new Error("KV not configured");
-
-  const [today, month] = await Promise.all([
-    kv.incr(dayStorageKey()),
-    kv.incr(monthStorageKey()),
-  ]);
-
-  return { today, month };
-}
-
-async function readLocalStats(): Promise<ViewStats> {
-  const data = await readLocalData();
-  const today = dayKey();
-  const month = monthKey();
-
-  return {
-    today: data.days[today] ?? 0,
-    month: data.months[month] ?? 0,
-  };
-}
-
-async function incrementLocalStats(): Promise<ViewStats> {
-  const data = await readLocalData();
-  const today = dayKey();
-  const month = monthKey();
-
-  const nextToday = (data.days[today] ?? 0) + 1;
-  const nextMonth = (data.months[month] ?? 0) + 1;
-
-  data.days[today] = nextToday;
-  data.months[month] = nextMonth;
-
-  await writeLocalData(data);
-
-  return { today: nextToday, month: nextMonth };
-}
-
-export async function getViewStats(): Promise<ViewStats> {
-  if (getKvClient()) {
-    try {
-      return await readKvStats();
-    } catch {
-      /* fall through to local */
-    }
+  if (!kv) {
+    if (process.env.VERCEL) throw new Error("KV unavailable");
+    const result = localQueue.then(() => localStats(day, id));
+    localQueue = result.then(() => undefined, () => undefined);
+    return result;
   }
-
-  if (!process.env.VERCEL) {
-    return readLocalStats();
+  const keys = ["progo:views:day:" + day, "progo:views:month:" + day.slice(0, 7)];
+  if (id) {
+    const [today, month] = await kv.eval<[], [number, number]>(countOnce, [
+      ...keys, "progo:views:seen:" + day + ":" + id,
+    ], []);
+    return stats(day, today, month);
   }
-
-  return { today: 0, month: 0 };
-}
-
-export async function recordView(): Promise<ViewStats> {
-  if (getKvClient()) {
-    try {
-      return await incrementKvStats();
-    } catch {
-      /* fall through */
-    }
-  }
-
-  if (!process.env.VERCEL) {
-    return incrementLocalStats();
-  }
-
-  return { today: 0, month: 0 };
-}
-
-export function getSessionDayKey(): string {
-  return dayKey();
+  const [today, month] = await kv.mget<[number | null, number | null]>(...keys);
+  return stats(day, today ?? 0, month ?? 0);
 }

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { PrivacyDocumentView } from "@/components/legal/PrivacyDocumentView";
 import { type Locale } from "@/i18n/routing";
 import { LEGAL } from "@/lib/legal";
-import { localeAlternates } from "@/lib/metadata";
+import { localeAlternates, openGraphLocale, socialImage } from "@/lib/metadata";
 import { formatPrivacyUpdated, getPrivacyDocument } from "@/lib/privacy/localize";
 import { SITE_URL } from "@/lib/site";
 
@@ -15,8 +15,10 @@ export async function generateMetadata({
   const { locale } = await params;
   const doc = getPrivacyDocument(locale as Locale);
   const title = `${doc.title} | ProGo`;
-  const description =
-    "Learn how ProGo processes and protects personal data across the ProGo website, logistics platform, and ProGo Driver mobile application.";
+  const t = await getTranslations({ locale, namespace: "meta" });
+  const description = t("privacyDescription");
+
+  const image = socialImage(locale, "privacy");
 
   return {
     title,
@@ -24,6 +26,8 @@ export async function generateMetadata({
     robots: { index: true, follow: true },
     alternates: localeAlternates(locale, "privacy"),
     openGraph: {
+      locale: openGraphLocale(locale),
+      images: [image],
       title,
       description,
       type: "website",
@@ -31,7 +35,8 @@ export async function generateMetadata({
       siteName: "ProGo",
     },
     twitter: {
-      card: "summary",
+      images: [image],
+      card: "summary_large_image",
       title,
       description,
     },

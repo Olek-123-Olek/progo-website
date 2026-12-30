@@ -1,0 +1,49 @@
+.gate {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  opacity: 0;
+  filter: drop-shadow(0 0 3px #30ff70) drop-shadow(0 0 9px #35ff86);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .motion[data-ready] figure[data-entered] {
+    animation: reveal 800ms cubic-bezier(.2,.7,.25,1) backwards;
+  }
+
+  .motion[data-ready] figure[data-entered] .gate {
+    animation: glow 4.6s ease-in-out infinite;
+  }
+
+  .motion article[data-entered] {
+    animation: rise 620ms cubic-bezier(.2,.7,.25,1) backwards;
+  }
+
+  @media (min-width: 768px) {
+    .motion article[data-entered]:nth-child(2) { animation-delay: 110ms; }
+    .motion article[data-entered]:nth-child(3) { animation-delay: 220ms; }
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .motion article { transition: transform 280ms ease, box-shadow 280ms ease; }
+    .motion article:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 26px #104e8515;
+    }
+  }
+}
+
+@keyframes reveal {
+  from { opacity: .58; translate: 0 8px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes glow {
+  0%, 100% { opacity: .12; }
+  45% { opacity: .82; }
+}
+@keyframes rise {
+  from { opacity: .32; translate: 0 14px; }
+  to { opacity: 1; translate: 0 0; }
+}

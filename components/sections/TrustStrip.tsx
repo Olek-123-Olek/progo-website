@@ -1,35 +1,32 @@
 import { useTranslations } from "next-intl";
-import { TRUST_ITEM_COUNT } from "@/lib/constants";
+import { Icon } from "@/components/ui/Icon";
 
-const DOT_CLASSES = [
-  "trust-dot-cyan",
-  "trust-dot-green",
-  "trust-dot-amber",
-  "trust-dot-red",
-  "trust-dot-cyan",
-] as const;
+const features = ["fleet", "plan", "docs", "chat", "map"] as const;
 
 export function TrustStrip() {
   const t = useTranslations("trust");
 
   return (
-    <section className="relative border-y border-white/5 bg-navy-900/25 backdrop-blur-[2px] py-8">
-      <div className="mx-auto max-w-7xl px-4 md:px-8">
-        <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-4">
-          {Array.from({ length: TRUST_ITEM_COUNT }, (_, i) => (
-            <div
-              key={i}
-              className="flex items-center gap-2 animate-fade-in-up"
-              style={{ animationDelay: `${i * 80}ms` }}
-            >
-              <span className={`h-1.5 w-1.5 rounded-full ${DOT_CLASSES[i % DOT_CLASSES.length]}`} />
-              <span className="text-sm font-medium text-text-secondary whitespace-nowrap">
-                {t(`items.${i}`)}
-              </span>
-            </div>
-          ))}
-        </div>
-      </div>
+    <section
+      id="capabilities"
+      className="relative scroll-mt-24 bg-gradient-to-r from-white to-[#edf7ff] px-4 pt-5 pb-12 sm:px-8 lg:pb-16 xl:px-14"
+    >
+      <ul className="mx-auto grid max-w-[1328px] grid-cols-2 items-stretch gap-y-7 rounded-3xl border border-[#dcebf8] bg-white py-7 text-center shadow-[0_12px_42px_#104e8510] md:grid-cols-5 md:py-8">
+        {features.map(key => (
+          <li
+            key={key}
+            className="flex flex-col items-center border-[#dce8f3] px-2 even:border-l max-md:last:col-span-2 md:not-first:border-l lg:px-3"
+          >
+            <Icon name={key} size={40} className="text-[#0073ce]" />
+            <h2 className="mt-3 text-base leading-tight font-semibold tracking-tight text-[#062d52] lg:text-[19px]">
+              {t(key + ".title")}
+            </h2>
+            <p className="mt-1.5 text-sm leading-5 text-balance text-[#506982] xl:text-[15px]">
+              {t(key + ".description")}
+            </p>
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }

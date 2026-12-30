@@ -1,66 +1,33 @@
+import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { GlassCard } from "@/components/ui/GlassCard";
-import { Icon } from "@/components/ui/Icon";
-import { SectionHeader } from "@/components/ui/SectionHeader";
-import { SOLUTION_KEYS } from "@/lib/constants";
 
-const iconMap = {
-  map: "map",
-  plan: "plan",
-  driver: "driver",
-  docs: "docs",
-  messages: "messages",
-  accounting: "accounting",
-} as const;
-
-const accentMap = {
-  map: "cyan",
-  plan: "green",
-  driver: "red",
-  docs: "amber",
-  messages: "cyan",
-  accounting: "green",
-} as const;
-
-const iconTone = {
-  map: "bg-cyan-glow/10 text-cyan-glow glow-cyan",
-  plan: "bg-green-accent/10 text-green-glow glow-green",
-  driver: "bg-red-accent/10 text-red-accent glow-red",
-  docs: "bg-amber-accent/10 text-amber-glow glow-amber",
-  messages: "bg-cyan-glow/10 text-cyan-glow glow-cyan",
-  accounting: "bg-green-accent/10 text-green-glow glow-green",
-} as const;
+import { products } from "@/lib/progo-products";
+import styles from "./Solution.module.css";
 
 export function Solution() {
   const t = useTranslations("solution");
 
   return (
-    <section id="solution" className="relative py-24 md:py-32">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-cyan-glow/[0.03] to-transparent" />
-      <div className="relative mx-auto max-w-7xl px-4 md:px-8">
-        <SectionHeader label={t("label")} title={t("title")} description={t("description")} />
-
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {SOLUTION_KEYS.map((key, i) => (
-            <GlassCard
-              key={key}
-              accent={accentMap[key]}
-              className="group animate-fade-in-up"
-              style={{ animationDelay: `${(i + 1) * 100}ms` }}
-            >
-              <div className="mb-4 flex items-center gap-3">
-                <div className={`flex h-12 w-12 items-center justify-center rounded-xl transition-transform group-hover:scale-110 ${iconTone[key]}`}>
-                  <Icon name={iconMap[key]} size={24} />
-                </div>
-                <Icon name="arrow" size={20} className="arrow-accent opacity-60" />
+    <section id="solution" aria-labelledby="solution-title" className="relative scroll-mt-28 bg-[#f4f9ff] px-4 py-12 text-[#062d52] sm:px-8 lg:py-16">
+      <div className="mx-auto max-w-[1216px]">
+        <div className="text-center">
+          <p className="text-xs font-bold tracking-[0.13em] text-[#0068bb] uppercase">{t("label")}</p>
+          <h2 id="solution-title" className="mt-4 text-[clamp(2rem,4vw,3.5rem)] leading-[1.1] font-bold tracking-[-0.045em]">
+            {t("title")} <span className="inline-block text-[#0073ce]">{t("line")}</span>
+          </h2>
+          <p className="mx-auto mt-4 max-w-3xl text-balance font-semibold leading-relaxed text-[#435e78] lg:text-lg">{t("description")}</p>
+        </div>
+        <div className="mt-10 grid items-start gap-6 md:grid-cols-3 md:gap-4 lg:gap-6">
+          {products.map(({ id, name, image, crop }) => (
+            <article key={id} id={`progo-${id}`} tabIndex={-1} className={styles.card + " mx-auto w-full max-w-[460px] overflow-hidden rounded-3xl border border-[#dce9f5] bg-white shadow-[0_12px_36px_#104e8510] motion-safe:transition-transform motion-safe:hover:-translate-y-1"}>
+              <div className="relative aspect-[5/3] bg-[#e6f3ff]">
+                <Image src={image} alt="" fill sizes="(min-width: 1280px) 390px, (min-width: 768px) 31vw, (min-width: 500px) 460px, 94vw" className={`object-cover ${crop}`} />
               </div>
-              <h3 className="text-lg font-semibold text-text-primary mb-2">
-                {t(`items.${key}.title`)}
-              </h3>
-              <p className="text-sm leading-relaxed text-text-secondary">
-                {t(`items.${key}.description`)}
-              </p>
-            </GlassCard>
+              <div className="p-5 lg:p-7">
+                <h3 className="text-xl font-bold tracking-tight lg:text-[26px]">{name}</h3>
+                <p className="mt-2 leading-6 text-[#435e78] md:min-h-18 lg:min-h-12">{t(id)}</p>
+              </div>
+            </article>
           ))}
         </div>
       </div>

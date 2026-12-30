@@ -1,7 +1,7 @@
+import { PartnerPrinciples } from "@/components/sections/PartnerPrinciples";
 import { setRequestLocale, getTranslations } from "next-intl/server";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
-import { TrialBanner } from "@/components/sections/TrialBanner";
 import { Hero } from "@/components/sections/Hero";
 import { Problem } from "@/components/sections/Problem";
 import { WhyDifferent } from "@/components/sections/WhyDifferent";
@@ -14,10 +14,8 @@ import { Pricing } from "@/components/sections/Pricing";
 import { ContactSection } from "@/components/sections/ContactSection";
 import { Faq } from "@/components/sections/Faq";
 import { FinalCta } from "@/components/sections/FinalCta";
-import { SocialLinks } from "@/components/sections/SocialLinks";
 import { JsonLd } from "@/components/ui/JsonLd";
 import { StickyMobileCta } from "@/components/ui/StickyMobileCta";
-import { RevealObserver } from "@/components/ui/RevealObserver";
 import { type Locale } from "@/i18n/routing";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -74,31 +72,22 @@ export default async function HomePage({
     <>
       <JsonLd data={[orgJsonLd, faqJsonLd]} />
       <Header />
-      <main className="pb-20 lg:pb-0">
-        <TrialBanner />
+      <main className="progo-home bg-white">
         <Hero />
         <TrustStrip />
-        <div className="section-divider mx-auto max-w-7xl" />
+        <PartnerPrinciples />
         <Problem />
-        <div className="section-divider mx-auto max-w-7xl" />
         <WhyDifferent />
-        <div className="section-divider mx-auto max-w-7xl" />
         <Comparison />
-        <div className="section-divider mx-auto max-w-7xl" />
         <Solution />
-        <div className="section-divider mx-auto max-w-7xl" />
         <HowItWorks />
-        <div className="section-divider mx-auto max-w-7xl" />
         <Features />
-        <div className="section-divider mx-auto max-w-7xl" />
         <Pricing />
         <FinalCta />
         <Faq />
         <ContactSection />
-        <SocialLinks />
       </main>
       <StickyMobileCta />
-      <RevealObserver />
       <Footer />
     </>
   );

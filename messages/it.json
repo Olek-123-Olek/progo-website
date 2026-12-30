@@ -1,10 +1,28 @@
 {
+  "partnerPrinciples": {
+    "label": "Perché ProGo?",
+    "title": "La qualità prima",
+    "accent": "della quantità.",
+    "intro": "Riuniamo aziende che danno valore alla fiducia, alla responsabilità e al rispetto di chi partecipa al trasporto.",
+    "verified": "Il metodo ProGo",
+    "open": "Accesso senza controlli",
+    "verifiedAlt": "I robot ProGo verificano un badge all’ingresso dell’ufficio.",
+    "openAlt": "I visitatori passano accanto a un robot addormentato.",
+    "checks": "Verifichiamo ogni azienda",
+    "checksBody": "Prima di concedere l’accesso verifichiamo i dati aziendali, le recensioni e la reputazione sulle piattaforme di settore.",
+    "respect": "Contano gli impegni",
+    "respectBody": "Per noi è importante che clienti e trasportatori rispettino il lavoro reciproco e gli accordi presi.",
+    "tools": "Un unico spazio di lavoro",
+    "toolsBody": "Ordini, veicoli, stati, documenti, foto, orari di arrivo previsti e chat del team su una sola piattaforma."
+  },
   "meta": {
-    "title": "ProGo — Tutta la logistica. Una mappa.",
-    "description": "ProGo è un sistema operativo logistico condiviso per vettori, dispatcher, autisti, clienti e spedizionieri. Non un altro portale — una piattaforma live per veicoli, carichi, GPS, stati, documenti, chat e contabilità.",
-    "ogDescription": "Sistema operativo logistico condiviso per vettori, autisti, dispatcher e clienti. Basta saltare tra WhatsApp, Excel e portali clienti.",
-    "ogTitle": "Una piattaforma. Tutta la logistica. Una mappa.",
-    "ogTagline": "Tutta la logistica. Una mappa."
+    "title": "ProGo — Piattaforma per la gestione di trasporti e logistica",
+    "description": "Gestisci flotta, ordini, stati delle spedizioni e documenti in ProGo. Consulta la posizione dei veicoli tramite il servizio GPS del trasportatore.",
+    "ogTitle": "Tutta la logistica. Un’unica piattaforma.",
+    "ogDescription": "Flotta, ordini, documenti e stati delle spedizioni in un unico posto. Verifichiamo ogni azienda prima di concedere l’accesso.",
+    "ogTagline": "Primo mese gratuito",
+    "privacyDescription": "Scopri come ProGo tratta i dati personali sul sito, sulla piattaforma e nelle app ProGo Driver e ProGo Dispatcher.",
+    "choicesDescription": "Gestisci le preferenze relative ai cookie e alle analisi di ProGo. Scopri come richiedere accesso, rettifica, esportazione o cancellazione dei dati."
   },
   "common": {
     "tagline": "Tutta la logistica. Una mappa.",
@@ -29,12 +47,30 @@
   },
   "cookie": {
     "title": "Preferenze cookie",
-    "message": "Usiamo analisi rispettose della privacy per capire il traffico. Puoi accettare l'analisi o solo i cookie essenziali.",
-    "accept": "Accetta analisi",
-    "essential": "Solo essenziali",
-    "privacy": "Informativa sulla privacy"
+    "message": "I cookie essenziali garantiscono il funzionamento del sito. Contiamo separatamente una visita al giorno per browser. Attiviamo Vercel Analytics e Speed Insights solo con il tuo consenso. Puoi cambiare la tua scelta nelle impostazioni sulla privacy.",
+    "accept": "Consenti le analisi",
+    "essential": "Solo cookie essenziali",
+    "privacy": "Informativa sulla privacy",
+    "required": "Cookie necessari",
+    "requiredInfo": "Consentono al sito di funzionare e memorizzano la tua scelta. Una visita al giorno per browser. Il totale mensile è la somma delle visite giornaliere.",
+    "always": "Sempre attivi",
+    "optional": "Analisi del sito",
+    "optionalInfo": "Vercel Analytics e Vercel Speed Insights ci aiutano a misurare il traffico e la velocità del sito.",
+    "save": "Salva preferenze",
+    "saved": "Preferenze salvate.",
+    "failed": "Salvataggio non riuscito. Verifica che il browser consenta di salvare i dati del sito."
+  },
+  "header": {
+    "platform": "Piattaforma",
+    "features": "Funzionalità",
+    "pricing": "Tariffe",
+    "contact": "Contatti",
+    "login": "Accedi"
   },
   "nav": {
+    "ecosystem": "Ecosistema ProGo",
+    "ourSolution": "La nostra soluzione",
+    "logistics": "Sfide logistiche",
     "problem": "Problema",
     "whyProgo": "Perché ProGo",
     "howItWorks": "Come funziona",
@@ -42,6 +78,16 @@
     "pricing": "Prezzi",
     "faq": "FAQ",
     "contact": "Contatto"
+  },
+  "intro": {
+    "badge": "Piattaforma logistica internazionale",
+    "title": "Tutta la logistica.",
+    "line": "Una piattaforma.",
+    "body": "Gestisci flotta, ordini, documenti e team in un unico spazio con ProGo.",
+    "cta": "Prova gratis",
+    "trial": "Il primo mese è gratuito",
+    "fleet": "Flotta",
+    "docs": "Documenti"
   },
   "hero": {
     "badge": "Tutta la logistica. Una mappa.",
@@ -62,40 +108,40 @@
     "month": "Questo mese",
     "monthShort": "mese",
     "live": "live",
-    "ariaLabel": "Visualizzazioni reali del sito oggi e questo mese"
+    "ariaLabel": "Una visita al giorno per browser. Il totale mensile è la somma delle visite giornaliere."
   },
   "trialBanner": {
     "ariaLabel": "Offerta di prova gratuita",
     "badge": "1 mese gratis",
     "badgeHint": "Accesso completo alla piattaforma · Nessun impegno",
-    "title": "Vettori, speditori & produttori — <highlight>provate ProGo gratis per 30 giorni</highlight>",
-    "subtitle": "Che gestiate camion, movimentiate merci o produciate beni e cercate trasporto — unitevi alla piattaforma e scoprite se una mappa live cambia il vostro lavoro.",
+    "title": "Vettori, speditori & produttori — <highlight>Il primo mese è gratuito</highlight>",
+    "subtitle": "Dopo aver verificato la tua azienda, attiviamo il tuo accesso a ProGo. Il mese gratuito inizia al momento dell’attivazione.",
     "audiences": {
       "carriers": "Vettori & gestori di flotta",
       "shippers": "Aziende con merci da trasportare",
       "producers": "Produttori in cerca di veicoli"
     },
     "points": {
-      "access": "Accesso completo: veicoli, carichi, GPS, stati, documenti e chat di team",
+      "access": "Accesso completo: veicoli, carichi, stati, documenti e chat di team",
       "stay": "Vi piace? Restate — definiremo insieme il passo successivo",
       "leave": "Non fa per voi? Andate via quando volete — senza pressione"
     },
-    "cta": "Inizia il mese gratuito",
+    "cta": "Richiedi l’accesso gratuito",
     "ctaHint": "Prova prima · Decidi dopo · Cancella quando vuoi",
-    "daysNumber": "30",
-    "daysLabel": "Giorni",
+    "daysNumber": "1",
+    "daysLabel": "mese",
     "freeLabel": "GRATIS"
   },
   "map": {
-    "title": "Mappa operazioni live",
+    "title": "Mappa dei trasporti",
     "region": "UE · Corridoio centrale",
-    "ariaLabel": "Mappa logistica live con veicoli, carichi e SOS",
-    "screenshotAlt": "Piattaforma ProGo — mappa GPS live con menu flotta e filtri",
+    "ariaLabel": "Mappa con lo stato dei veicoli e dei carichi",
+    "screenshotAlt": "Mappa ProGo con menu della flotta e filtri",
     "commandVehicles": "Veicoli attivi",
     "commandLoads": "Carichi attivi",
     "commandDocuments": "Documenti",
     "commandCompanies": "Aziende online",
-    "floatVehicle": "Veicolo online",
+    "floatVehicle": "Veicolo in viaggio",
     "floatVehicleRoute": "PL → DE",
     "floatLoad": "Nuovo carico",
     "floatLoadRoute": "Amburgo → Parigi",
@@ -104,7 +150,7 @@
     "floatCmr": "CMR caricato",
     "floatCmrStatus": "Completato",
     "vehicleCallout": "Veicolo #24",
-    "vehicleMeta": "DE → PL · 68 km/h",
+    "vehicleMeta": "DE → PL",
     "loadCallout": "Carico PG-1042",
     "loadMeta": "12 pallet · In transito",
     "sosCallout": "SOS pronto",
@@ -117,7 +163,7 @@
     "statsLoads": "Carichi",
     "statsDocuments": "Documenti",
     "statsSos": "SOS",
-    "gpsActive": "GPS live",
+    "gpsActive": "GPS del vettore",
     "menu": {
       "myPlan": "Il mio piano",
       "phoneBook": "Rubrica",
@@ -125,7 +171,7 @@
       "orders": "Ordini",
       "chats": "Chat",
       "mechanic": "Meccanico",
-      "gps": "GPS",
+      "gps": "GPS del vettore",
       "accounting": "Contabilità"
     },
     "filters": {
@@ -142,241 +188,189 @@
     }
   },
   "trust": {
-    "items": [
-      "Creato da professionisti della logistica",
-      "Progettato per il lavoro di dispatch reale",
-      "Workflow driver-first",
-      "Collaborazione tra aziende",
-      "Focus logistica UE"
-    ]
-  },
-  "problem": {
-    "label": "Il problema",
-    "title": "La logistica è sovraccarica di sistemi disconnessi.",
-    "description": "Oggi ogni azienda ha il proprio CRM, portale o app. Gli autisti si registrano in molti sistemi, aggiornano gli stati in posti diversi e caricano documenti in portali separati. I dispatcher dimenticano upload e stati e perdono ore su WhatsApp, Excel e email — poi penali e ritardi nei pagamenti.",
-    "cards": {
-      "portals": {
-        "title": "Troppi portali clienti",
-        "description": "Ogni cliente ha il proprio sistema. Gli autisti si registrano ancora e ancora per accedere ai carichi."
-      },
-      "status": {
-        "title": "Gli autisti dimenticano gli aggiornamenti",
-        "description": "Gli stati vivono su WhatsApp, telefonate e app separate — mai in un unico posto affidabile."
-      },
-      "documents": {
-        "title": "CMR e documenti mancanti",
-        "description": "I dispatcher dimenticano gli upload. I pagamenti si bloccano senza prova di consegna."
-      },
-      "chat": {
-        "title": "Caos WhatsApp",
-        "description": "Aggiornamenti critici spariscono nelle chat di gruppo. Nessuno conosce la verità su un carico."
-      },
-      "excel": {
-        "title": "Pianificazione Excel senza stato live",
-        "description": "I piani sembrano buoni sulla carta, ma l'ufficio non vede cosa succede sulla strada."
-      },
-      "payment": {
-        "title": "Ritardi nei pagamenti e penali",
-        "description": "Stati errati o in ritardo causano penali, dispute e regolamenti ritardati."
-      }
+    "fleet": {
+      "title": "Flotta",
+      "description": "Veicoli e stati"
+    },
+    "plan": {
+      "title": "Ordini",
+      "description": "Gestione dei trasporti"
+    },
+    "docs": {
+      "title": "Documenti",
+      "description": "Documenti e foto"
+    },
+    "chat": {
+      "title": "Chat",
+      "description": "Comunicazione del team"
+    },
+    "map": {
+      "title": "Mappa",
+      "description": "Posizioni ed ETA"
     }
   },
+  "problem": {
+    "label": "Le sfide della logistica",
+    "title": "Troppi sistemi.",
+    "line": "Poco tempo.",
+    "description": "Autisti, responsabili del traffico e titolari di aziende di trasporto passano ogni giorno da chat a fogli di calcolo, portali e telefonate. Informazioni importanti si perdono e il lavoro si complica.",
+    "items": {
+      "portals": "Sistemi e portali diversi per ogni cliente",
+      "chat": "Messaggi importanti persi nelle chat",
+      "documents": "Documenti mancanti o inviati in ritardo",
+      "status": "Stati dei veicoli non aggiornati",
+      "excel": "Pianificazione manuale su fogli di calcolo",
+      "payment": "Ritardi nei pagamenti e rischio di penali"
+    },
+    "alt": "Il robot ProGo si tiene la testa tra monitor e pile di documenti"
+  },
   "whyProgo": {
-    "label": "Perché ProGo è diverso",
-    "title": "Non un altro portale. Un sistema operativo condiviso.",
-    "description": "ProGo non è un portale cliente isolato o un CRM. È una piattaforma live dove vettori, autisti, dispatcher, spedizionieri e clienti lavorano insieme.",
-    "traditionalTitle": "Logistica tradizionale",
-    "progoTitle": "ProGo",
-    "traditional": [
-      "Molti portali — ogni cliente ha il proprio sistema",
-      "Caos WhatsApp — aggiornamenti persi nelle chat",
-      "CMR mancanti — documenti non collegati ai job",
-      "Stati in ritardo — nessuno vede la verità live",
-      "Penali e ritardi nei pagamenti",
-      "Nessuna visibilità condivisa tra aziende"
-    ],
-    "progo": [
-      "Una mappa condivisa per tutta l'operazione",
-      "Un piano live collegato ai dati reali",
-      "Un workflow autista — GPS, stato, documenti",
-      "Documenti collegati a ogni job",
-      "Visibilità condivisa tra partner",
-      "Contabilità collegata alle operazioni"
+    "label": "La soluzione ProGo",
+    "title": "Meno caos.",
+    "line": "Più controllo.",
+    "description": "ProGo riunisce titolari di aziende di trasporto, responsabili del traffico e autisti. Gestisci i trasporti, scambia documenti e coordina il team su una sola piattaforma.",
+    "alt": "Robot ProGo sorridente accanto a uno schermo con una mappa in un ufficio logistico",
+    "items": [
+      "Uno spazio di lavoro per tutto il team",
+      "Ordini e pianificazione dei trasporti",
+      "Veicoli, stati ed ETA sulla mappa",
+      "Documenti e foto associati agli ordini",
+      "Contatto diretto tra ufficio e autisti",
+      "Collegamento al sistema GPS del vettore"
     ]
   },
   "comparison": {
-    "label": "Confronto",
-    "title": "ProGo vs WhatsApp, Excel e portali clienti",
-    "description": "La maggior parte dei team logistici usa chat di gruppo, fogli di calcolo e portali separati. Un confronto onesto.",
-    "featureColumn": "Funzionalità",
-    "footnote": "Scenari tipici — il tuo setup può variare. ProGo sostituisce le pezze con una piattaforma live.",
-    "columns": {
-      "whatsapp": "WhatsApp",
-      "excel": "Excel / Sheets",
-      "portals": "Portali clienti",
-      "progo": "ProGo"
-    },
-    "values": {
-      "yes": "Sì",
-      "no": "No",
-      "partial": "Limitato"
-    },
-    "rows": {
-      "liveMap": {
-        "label": "Mappa GPS live per flotta e carichi",
-        "whatsapp": "no",
-        "excel": "no",
-        "portals": "partial",
-        "progo": "yes"
+    "label": "Confronto delle funzionalità",
+    "title": "Logistica quotidiana.",
+    "line": "Nuove possibilità.",
+    "description": "Scopri come ProGo aiuta a organizzare il lavoro quotidiano di un’azienda di trasporto.",
+    "process": "Attività",
+    "traditional": "Approccio tradizionale",
+    "progo": "Con ProGo",
+    "rows": [
+      {
+        "name": "Flotta",
+        "usual": "Fogli di calcolo separati",
+        "solution": "Elenco unico dei veicoli"
       },
-      "sharedView": {
-        "label": "Visibilità condivisa tra aziende",
-        "whatsapp": "no",
-        "excel": "no",
-        "portals": "no",
-        "progo": "yes"
+      {
+        "name": "Ordini",
+        "usual": "Email e file",
+        "solution": "Gestione degli ordini"
       },
-      "documents": {
-        "label": "Documenti collegati a ogni job",
-        "whatsapp": "partial",
-        "excel": "no",
-        "portals": "partial",
-        "progo": "yes"
+      {
+        "name": "Pianificazione",
+        "usual": "Aggiornamenti manuali in Excel",
+        "solution": "Pianificazione in My Plan"
       },
-      "statuses": {
-        "label": "Stati carico strutturati",
-        "whatsapp": "no",
-        "excel": "partial",
-        "portals": "partial",
-        "progo": "yes"
+      {
+        "name": "Stati",
+        "usual": "Chiamate e messaggi",
+        "solution": "Stati strutturati"
       },
-      "onePlatform": {
-        "label": "Vettori, autisti e clienti insieme",
-        "whatsapp": "no",
-        "excel": "no",
-        "portals": "no",
-        "progo": "yes"
+      {
+        "name": "Documenti",
+        "usual": "Ricerca nelle chat e nelle email",
+        "solution": "Documenti collegati agli ordini"
       },
-      "accounting": {
-        "label": "Contabilità collegata alle operazioni",
-        "whatsapp": "no",
-        "excel": "partial",
-        "portals": "no",
-        "progo": "yes"
+      {
+        "name": "Foto",
+        "usual": "Diverse app di messaggistica",
+        "solution": "Foto associate ai trasporti"
       },
-      "driverWorkflow": {
-        "label": "Workflow mobile dedicato agli autisti",
-        "whatsapp": "partial",
-        "excel": "no",
-        "portals": "partial",
-        "progo": "yes"
+      {
+        "name": "Comunicazione",
+        "usual": "Gruppi separati",
+        "solution": "Chat del team"
+      },
+      {
+        "name": "Posizione",
+        "usual": "Richiesta all’autista",
+        "solution": "Mappa, stati ed ETA"
+      },
+      {
+        "name": "GPS",
+        "usual": "Servizio separato",
+        "solution": "Collegamento al sistema GPS del vettore"
       }
-    }
+    ]
   },
   "stickyCta": {
-    "ariaLabel": "Offerta prova gratuita",
-    "badge": "30 giorni FREE",
-    "hint": "Piattaforma completa · Senza impegno",
-    "cta": "Inizia il mese gratuito"
+    "duration": "1 mese",
+    "free": "gratis",
+    "cta": "Prova",
+    "compact": "Prova gratis",
+    "ariaLabel": "Primo mese gratis"
   },
   "solution": {
-    "label": "La soluzione",
-    "title": "ProGo riunisce l'operazione in un unico workspace condiviso.",
-    "description": "Un sistema per tutti: veicoli, carichi, GPS, stati, documenti, chat, My Plan, contabilità, SOS e collaborazione tra aziende.",
-    "items": {
-      "map": {
-        "title": "Una mappa",
-        "description": "Veicoli, carichi, hub e SOS su un'unica mappa operativa live."
-      },
-      "plan": {
-        "title": "Un piano",
-        "description": "Pianificazione stile Excel collegata ai dati reali — non fogli statici."
-      },
-      "driver": {
-        "title": "Un workflow autista",
-        "description": "GPS, stati e documenti in un unico flusso mobile."
-      },
-      "docs": {
-        "title": "Un flusso documenti",
-        "description": "CMR e file allegati a ogni job, visibili a chi ne ha bisogno."
-      },
-      "messages": {
-        "title": "Un sistema chat",
-        "description": "Comunicazione strutturata per carico — non thread WhatsApp sparsi."
-      },
-      "accounting": {
-        "title": "Una vista contabilità",
-        "description": "Righe finanziarie condivise tra proprietario, cliente e vettore."
-      }
-    }
+    "label": "Ecosistema ProGo",
+    "title": "Tre prodotti.",
+    "line": "Una squadra.",
+    "description": "Un unico prezzo per tutti e tre i prodotti.",
+    "web": "Per titolari e personale d’ufficio",
+    "driver": "Per autisti",
+    "dispatcher": "Per responsabili del traffico"
   },
   "howItWorks": {
     "label": "Come funziona",
-    "title": "Dalla registrazione alle operazioni live in quattro passi.",
-    "description": "Collega azienda, flotta e partner — gestisci l'intero workflow logistico in un sistema.",
+    "title": "Un ordine.",
+    "line": "Tutti aggiornati.",
+    "alt": "Il robot ProGo mostra la conferma di carico sul telefono accanto al camion",
     "steps": {
       "1": {
-        "title": "Registra la tua azienda",
-        "description": "Crea il workspace ProGo e configura l'operazione logistica in pochi minuti."
+        "title": "L’ufficio crea l’ordine",
+        "description": "Inserisce i dati del trasporto e assegna il veicolo."
       },
       "2": {
-        "title": "Aggiungi veicoli, autisti e dispatcher",
-        "description": "Organizza la flotta, assegna ruoli e dai a ogni membro l'accesso giusto."
+        "title": "L’autista aggiorna lo stato",
+        "description": "Conferma il carico e lo scarico del veicolo."
       },
       "3": {
-        "title": "Connettiti con vettori, clienti o spedizionieri",
-        "description": "Invita partner così tutti lavorano sugli stessi job — non portali separati."
+        "title": "L’autista aggiunge foto e documenti",
+        "description": "Allega all’ordine le foto del carico, la CMR e gli altri documenti."
       },
       "4": {
-        "title": "Gestisci job, stati, documenti e contabilità in un sistema",
-        "description": "Pianifica carichi, traccia GPS, aggiorna stati, carica CMR e gestisci le finanze — tutto live."
+        "title": "Il team e il cliente vedono le modifiche",
+        "description": "Quando l’autista aggiorna lo stato o aggiunge una foto, il team e il cliente vedono subito la modifica nell’ordine."
       }
     }
   },
   "features": {
     "label": "Funzioni piattaforma",
-    "title": "Tutto ciò che serve alla tua operazione logistica — in un sistema.",
-    "description": "Mappa live, pianificazione, workflow autisti, documenti, comunicazione, contabilità e collaborazione — per il dispatch reale.",
+    "title": "Tutti gli strumenti.",
+    "line": "In un solo posto.",
     "items": {
       "map": {
-        "title": "Mappa live",
-        "description": "Veicoli, carichi, servizi, hub e SOS — tutto su una mappa operativa."
+        "title": "Mappa ProGo",
+        "description": "Consulta posizioni, stati e orari di arrivo stimati (ETA)."
       },
       "plan": {
         "title": "My Plan",
-        "description": "Pianificazione stile Excel con dettagli job live."
-      },
-      "driver": {
-        "title": "App autista",
-        "description": "GPS, aggiornamenti stato e upload documenti dalla strada."
-      },
-      "docs": {
-        "title": "Documenti e CMR",
-        "description": "Carica e collega file a ogni job per dispatch e finanza."
-      },
-      "messages": {
-        "title": "Chat e rubrica",
-        "description": "Comunicazione strutturata invece del caos WhatsApp."
-      },
-      "accounting": {
-        "title": "Contabilità",
-        "description": "Righe condivise tra proprietario, cliente e vettore."
-      },
-      "sos": {
-        "title": "SOS",
-        "description": "Aiuto sulla rotta quando gli autisti hanno bisogno di supporto rapido."
-      },
-      "collab": {
-        "title": "Collaborazione aziende",
-        "description": "Un job visibile alle aziende collegate."
+        "description": "Pianifica i trasporti e assegna gli ordini ai veicoli."
       },
       "fleet": {
-        "title": "Gestione flotta",
-        "description": "Veicoli, autisti e dispatcher con ruoli chiari."
+        "title": "Flotta",
+        "description": "Visualizza i veicoli e gli autisti assegnati."
       },
-      "monitor": {
-        "title": "Live Monitor",
-        "description": "Modalità ufficio/TV per consapevolezza operativa in tempo reale."
+      "orders": {
+        "title": "Ordini",
+        "description": "Crea gli ordini e assegna i veicoli."
+      },
+      "driver": {
+        "title": "Stato del viaggio",
+        "description": "L’autista conferma carico e scarico. Team e cliente vedono subito gli aggiornamenti."
+      },
+      "docs": {
+        "title": "Foto e documenti",
+        "description": "Allega foto del carico e CMR all’ordine."
+      },
+      "chat": {
+        "title": "Chat del team",
+        "description": "Confrontati con autisti e colleghi sui dettagli del viaggio."
+      },
+      "gps": {
+        "title": "GPS del vettore",
+        "description": "Collega il GPS del vettore per vedere la posizione del veicolo online."
       }
     }
   },
@@ -406,40 +400,48 @@
     "collabClient": "Cliente"
   },
   "pricing": {
-    "label": "Prezzi",
-    "title": "Prezzi semplici. Pagamento per gruppo utenti.",
-    "description": "Tutti i piani includono la funzionalità completa ProGo. Il prezzo dipende solo dal numero di utenti.",
-    "billing": {
-      "monthly": "Mensile",
-      "semiannual": "6 mesi",
-      "yearly": "Annuale"
-    },
-    "discount10": "-10%",
-    "discount20": "-20%",
-    "tiers": {
-      "tier1": "1–5 utenti",
-      "tier2": "5–15 utenti",
-      "tier3": "15–50 utenti",
-      "tier4": "50+ utenti"
-    },
-    "footerText": "Tutti i piani includono {highlight}. Il prezzo dipende solo dal numero di utenti.",
-    "footerDiscounts": "6 mesi: {d10} · Annuale: {d20}"
+    "label": "Tariffe ProGo",
+    "title": "La tua flotta.",
+    "line": "Il tuo piano.",
+    "description": "Ogni piano include ProGo Web, ProGo Driver e ProGo Dispatcher.",
+    "count": "Numero di veicoli",
+    "less": "Un veicolo in meno",
+    "more": "Un veicolo in più",
+    "slot": "Ogni veicolo occupa un posto a pagamento. L’autista viene assegnato al veicolo.",
+    "plan": "Il tuo piano",
+    "period": "al mese per azienda",
+    "vehicles": "Veicoli",
+    "staff": "Personale d’ufficio",
+    "from": "da",
+    "upTo": "fino a",
+    "quote": "Su richiesta",
+    "custom": "Su misura",
+    "contact": "Richiedi un preventivo",
+    "error": "Inserisci un numero intero da 1 in su.",
+    "showAll": "Vedi tutti i piani",
+    "hideAll": "Chiudi tabella",
+    "tierName": "Piano",
+    "cost": "Prezzo"
   },
   "cta": {
-    "title": "Pronto a connettere le tue operazioni logistiche?",
-    "description": "Unisciti a ProGo e sostituisci portali frammentati con un sistema live."
+    "label": "Accesso gratuito",
+    "title": "Prova ProGo.",
+    "line": "Il primo mese è gratuito.",
+    "description": "Riunisci flotta, autisti e ufficio in un’unica piattaforma. Scopri come ProGo ti aiuta a organizzare il lavoro quotidiano.",
+    "request": "Richiedi l’accesso gratuito",
+    "note": "Dopo aver verificato la tua azienda, attiviamo il tuo accesso a ProGo. Il mese gratuito inizia al momento dell’attivazione. Ti invieremo le credenziali via email."
   },
   "social": {
     "text": "Segui ProGo e unisciti alla community logistica"
   },
   "contact": {
-    "badge": "Contatto",
-    "title": "Parla con il team ProGo",
-    "description": "Raccontaci la tua operazione logistica. Ti aiuteremo a capire come ProGo può sostituire portali frammentati con una piattaforma live.",
-    "point1": "Risposta entro 24 ore nei giorni lavorativi.",
-    "point2": "Demo e supporto onboarding per vettori, mittenti e produttori.",
-    "point3": "Niente spam — i tuoi dati servono solo per rispondere alla richiesta.",
-    "emailNote": "Preferisci l'email? Scrivi direttamente a",
+    "badge": "Contatti",
+    "title": "Parliamo della vostra logistica.",
+    "description": "Raccontateci come organizzate i trasporti e cosa vorreste semplificare. Il team ProGo risponderà alle vostre domande.",
+    "point1": "Scoprite come autisti, responsabili del traffico e clienti consultano lo stato della spedizione.",
+    "point2": "Vi mostriamo dove trovare foto e documenti di ogni ordine.",
+    "point3": "Vi aiutiamo a scegliere il piano in base al numero di veicoli.",
+    "emailNote": "Potete anche scriverci direttamente a",
     "form": {
       "name": "Nome completo",
       "namePlaceholder": "Mario Rossi",
@@ -447,7 +449,7 @@
       "emailPlaceholder": "tu@azienda.it",
       "company": "Azienda",
       "companyPlaceholder": "La tua azienda (opzionale)",
-      "role": "Sono",
+      "role": "Ruolo",
       "rolePlaceholder": "Seleziona ruolo (opzionale)",
       "roles": {
         "carrier": "Vettore",
@@ -462,7 +464,7 @@
       "privacyPrefix": "Accetto l'",
       "privacyLink": "Informativa sulla privacy",
       "privacySuffix": "e autorizzo ProGo a contattarmi riguardo alla mia richiesta.",
-      "submit": "Invia messaggio",
+      "submit": "Invia",
       "submitting": "Invio in corso...",
       "sendAnother": "Invia un altro messaggio",
       "successTitle": "Messaggio inviato",
@@ -480,6 +482,20 @@
         "invalid_role": "Seleziona un ruolo valido dall'elenco.",
         "spam": "Impossibile inviare il messaggio. Riprova o scrivici via email."
       }
+    },
+    "homeForm": {
+      "name": "Nome e cognome",
+      "email": "Email aziendale",
+      "companyPlaceholder": "Facoltativo",
+      "role": "Ruolo",
+      "rolePlaceholder": "Facoltativo",
+      "messagePlaceholder": "Cosa volete sapere su ProGo? Ad esempio, come condividere le foto del carico con un cliente?",
+      "messageHint": "Da 5 a 4.000 caratteri.",
+      "responseTime": "Risponderemo all’indirizzo e-mail indicato.",
+      "successBody": "Grazie per il messaggio! Il team ProGo vi risponderà via e-mail.",
+      "errors": {
+        "invalid_message": "Inserite un messaggio da 5 a 4.000 caratteri."
+      }
     }
   },
   "footer": {
@@ -493,43 +509,43 @@
   "faq": {
     "label": "FAQ",
     "title": "Domande frequenti",
-    "description": "Risposte rapide su ProGo, la prova gratuita e come lavoriamo con vettori, spedizionieri e produttori.",
+    "description": "Scoprite come collaborare con il team, collegare il vostro GPS, scegliere un piano e provare ProGo gratuitamente.",
     "items": {
       "whatIsProgo": {
-        "q": "Cos'è ProGo?",
-        "a": "ProGo è un sistema operativo logistico condiviso — una piattaforma live per veicoli, carichi, GPS, stati, documenti, chat di team e contabilità. Sostituisce portali clienti, gruppi WhatsApp e fogli di calcolo."
+        "q": "Che cos’è ProGo e come aiuta a gestire i trasporti?",
+        "a": "ProGo riunisce ordini, stati delle spedizioni, foto, documenti e messaggi. Il team e il cliente vedono gli aggiornamenti dell’ordine e l’orario di arrivo previsto (ETA)."
       },
       "whoFor": {
-        "q": "Per chi è ProGo?",
-        "a": "Vettori, dispatcher, autisti, clienti merci, produttori e spedizionieri che vogliono una mappa e un flusso di lavoro unico."
+        "q": "Chi usa ProGo?",
+        "a": "I trasportatori e gli spedizionieri organizzano i trasporti in ProGo Web. I responsabili del traffico comunicano con gli autisti tramite ProGo Dispatcher. Gli autisti aggiornano lo stato delle spedizioni in ProGo Driver."
       },
       "freeTrial": {
-        "q": "Come funziona la prova di 30 giorni?",
-        "a": "Accesso completo per 30 giorni, senza impegno. Se ProGo non fa per voi, potete uscire in qualsiasi momento."
+        "q": "Come funziona la prova gratuita di ProGo?",
+        "a": "Dopo aver verificato la tua azienda, attiviamo il tuo accesso a ProGo. Il mese gratuito inizia al momento dell’attivazione. Hai accesso completo senza impegno e puoi interrompere la prova in qualsiasi momento."
       },
       "afterTrial": {
-        "q": "Cosa succede dopo la prova?",
-        "a": "Scegliete un piano in base al numero di utenti. Prezzi trasparenti sul sito — nessun costo nascosto."
+        "q": "Come continuare a usare ProGo dopo la prova?",
+        "a": "Inserite il numero di veicoli aziendali nel calcolatore delle tariffe per vedere il piano più adatto e il costo mensile. Per le flotte con almeno 201 veicoli prepariamo un’offerta personalizzata."
       },
       "difference": {
-        "q": "In cosa differisce ProGo da un CRM o portale clienti?",
-        "a": "I portali sono spesso isolati. ProGo è un sistema live dove tutti lavorano sulla stessa mappa e sugli stessi dati — in tempo reale."
+        "q": "È possibile collegare il proprio GPS a ProGo?",
+        "a": "Sì. Il trasportatore può associare il proprio servizio GPS a un veicolo e consultarne la posizione online tramite quel servizio. ProGo non offre un servizio proprio di localizzazione GPS. È l’autista ad aggiornare lo stato della spedizione."
       },
       "driverApp": {
-        "q": "C'è un'app mobile per gli autisti?",
-        "a": "Sì. Gli autisti usano l'app ProGo per stati, documenti, chat e GPS — collegata alla stessa mappa live dei dispatcher."
+        "q": "Cosa può fare l’autista con ProGo Driver?",
+        "a": "L’autista aggiorna lo stato della spedizione, aggiunge foto e documenti e comunica in chat con il responsabile del traffico. Il team e il cliente vedono subito il nuovo stato e le foto nell’ordine."
       },
       "pricingModel": {
-        "q": "Come si calcola il prezzo?",
-        "a": "In base al numero di utenti. Tutti i piani con funzionalità complete. Sconti per fatturazione semestrale e annuale."
+        "q": "Come si calcola il costo dell’abbonamento ProGo per l’azienda?",
+        "a": "Il canone mensile per la vostra azienda dipende dal numero di veicoli. Ogni veicolo occupa un posto a pagamento e ha un autista assegnato. Il piano determina quanti impiegati d’ufficio sono inclusi. Il prezzo comprende ProGo Web, ProGo Driver e ProGo Dispatcher."
       },
       "dataPrivacy": {
-        "q": "Come proteggete i miei dati?",
-        "a": "Trattiamo i dati solo per fornire il servizio e rispondere alle richieste. Dettagli nella nostra Informativa sulla privacy."
+        "q": "Come utilizza ProGo i miei dati?",
+        "a": "Utilizziamo i dati per fornire i nostri servizi e rispondere alle vostre richieste. Per i dettagli consultate l’informativa sulla privacy."
       },
       "howToStart": {
-        "q": "Come iniziare?",
-        "a": "Aprite la piattaforma o contattateci tramite il modulo. Rispondiamo di solito entro 24 ore."
+        "q": "Come ottenere l’accesso a ProGo?",
+        "a": "Compilate il modulo di richiesta o scrivete a admin@progo.one. Descrivete brevemente la vostra azienda e le attività di trasporto. Dopo aver verificato la richiesta, vi invieremo le credenziali via e-mail."
       }
     }
   },
@@ -578,7 +594,7 @@
         "title": "Cookie",
         "paragraphs": [
           "Vercel Analytics per misurare il traffico.",
-          "Session storage per il contatore visualizzazioni."
+          "Il contatore salva in localStorage la data e, fino alla conferma della visita, un identificativo casuale. Il dato viene sostituito alla visita successiva in un giorno diverso secondo l’ora di Varsavia. Il server conserva un identificativo per evitare duplicati per un massimo di 26 ore. Una visita al giorno per browser. Il totale mensile è la somma delle visite giornaliere."
         ]
       },
       "retention": {
@@ -605,15 +621,15 @@
     }
   },
   "startAccess": {
-    "metaTitle": "Inizia il mese gratis — ProGo",
-    "metaDescription": "Richiedi l’accesso ProGo per un mese gratuito. Descrivi azienda e tipo di attività — creiamo l’account e rispondiamo via e-mail.",
+    "metaTitle": "ProGo — Il primo mese è gratuito",
+    "metaDescription": "Richiedi un mese gratuito su ProGo. Dopo aver verificato la tua azienda, attiviamo il tuo accesso a ProGo. Il mese gratuito inizia al momento dell’attivazione.",
     "badge": "Accesso mese gratuito",
     "title": "Contatta l’admin per iniziare il mese gratuito",
-    "description": "Il trial non è un login istantaneo. Scrivi a admin@progo.one: di cosa si occupa la tua azienda e come funziona la logistica — trasporto, merce, produzione o spedizione. Dopo la verifica prepariamo la registrazione e inviamo l’accesso via e-mail.",
+    "description": "Scrivi a admin@progo.one: di cosa si occupa la tua azienda e come funziona la logistica — trasporto, merce, produzione o spedizione. Dopo aver verificato la tua azienda, attiviamo il tuo accesso a ProGo. Il mese gratuito inizia al momento dell’attivazione. Ti invieremo le credenziali via email.",
     "emailCta": "Scrivi a",
     "emailHint": "Apri la mail con oggetto pronto oppure usa il modulo a destra — entrambi arrivano nella stessa casella.",
     "emailSubject": "ProGo — richiesta accesso trial",
-    "emailBody": "Buongiorno,\n\nvorrei richiedere un mese di prova ProGo.\n\nNome azienda:\nPaese:\nTipo di attività (trasporto / merce / produzione / spedizione / altro):\nDimensione flotta o carichi mensili:\nUtenti necessari:\nReferente:\nTelefono (opzionale):\n\nBreve descrizione del lavoro attuale:\n\n",
+    "emailBody": "Buongiorno,\n\nvorrei provare ProGo gratuitamente per un mese a partire dall’attivazione dell’accesso dopo la verifica della mia azienda.\n\nNome azienda:\nPaese:\nTipo di attività (trasporto / merce / produzione / spedizione / altro):\nDimensione flotta o carichi mensili:\nUtenti necessari:\nReferente:\nTelefono (opzionale):\n\nBreve descrizione del lavoro attuale:\n\n",
     "stepsTitle": "Come ottenere l’accesso",
     "steps": {
       "1": {
@@ -626,7 +642,7 @@
       },
       "3": {
         "title": "Ricevi l’accesso via e-mail",
-        "description": "Esaminiamo la richiesta, prepariamo la registrazione e rispondiamo con i passi successivi per il mese gratuito."
+        "description": "Dopo aver verificato la tua azienda, attiviamo il tuo accesso a ProGo. Il mese gratuito inizia al momento dell’attivazione. Ti invieremo le credenziali via email."
       }
     },
     "checklistTitle": "Includi nel messaggio",
@@ -641,11 +657,11 @@
     "existingUser": "Hai già un account?",
     "openPlatform": "Apri la piattaforma",
     "backHome": "Torna alla home",
-    "companyPlaceholder": "Nome della tua azienda",
-    "rolePlaceholder": "Seleziona il tipo di attività",
+    "companyPlaceholder": "Nome azienda",
+    "rolePlaceholder": "Scegli il ruolo",
     "messagePlaceholder": "Descrivi l’azienda: logistica trasporto o merce? Flotta? Carichi? Cosa vuoi provare in ProGo…",
     "messageHint": "Indica tipo di attività e dati aziendali così sappiamo chi registrare.",
-    "formSubmit": "Richiedi il mese gratuito",
+    "formSubmit": "Richiedi accesso",
     "successTitle": "Richiesta inviata",
     "successBody": "Grazie. Esamineremo i dati e invieremo a breve le istruzioni di accesso via e-mail."
   }

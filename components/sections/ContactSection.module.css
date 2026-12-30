@@ -1,0 +1,106 @@
+.form {
+  display: grid;
+  align-items: center;
+  min-width: 0;
+  color: #062d52;
+  color-scheme: light;
+}
+.form :global(.glass-card) {
+  background: white;
+  border: none;
+  box-shadow: none;
+  padding: clamp(20px, 3vw, 46px);
+  min-width: 0;
+}
+.form label, .form h3 { color: #103456; }
+.form p, .form :global(.contact-privacy) { color: #49627c; }
+.form a, .form label > span, .form :global(.contact-form-success) svg { color: #006abb; }
+.form :global(.contact-field) { min-width: 0; }
+.form :global(.contact-input) {
+  background-color: #f7fbff;
+  border-color: #cedeee;
+  color: #123759;
+  padding-inline: 12px;
+  font-size: 14px;
+}
+.form select:global(.contact-input) { padding-right: 32px; }
+.form :global(.contact-input):focus { border-color: #0075ca; box-shadow: 0 0 0 3px #0075ca18; }
+.form :global(.contact-checkbox) { accent-color: #0071c8; }
+.form form > div:has(> button) { flex-direction: column; align-items: center; gap: 12px; }
+.form button[type="submit"] {
+  width: 100%;
+  color: white;
+  background: #0071c8;
+  box-shadow: 0 6px 16px #0071c824;
+}
+.form button svg { color: inherit; }
+.form :global(.contact-form-error) p:first-child { color: #af1830; }
+@media (min-width: 1024px) and (max-width: 1140px) {
+  .form :global(.contact-form-grid) { grid-template-columns: 1fr; }
+}
+@media (max-width: 639px) {
+  .form :global(.contact-input) { font-size: 16px; }
+}
+
+.routes {
+  display: none;
+  color: white;
+  stroke-linecap: round;
+  stroke-dasharray: 20 145;
+}
+.form button[type="submit"]:disabled svg { display: none; }
+.form button[type="submit"]:disabled::before {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ffffff60;
+  border-top-color: white;
+  border-radius: 50%;
+}
+.form :global(.contact-form-success) button {
+  color: #006abb;
+  border: 1px solid #bedcf6;
+}
+.form :global(.contact-field):focus-within label { color: #006abb; }
+.form :global(.contact-input):focus { background-color: white; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .routes {
+    display: inline;
+    animation: sweep 6s ease-in-out infinite;
+  }
+  .form :global(.contact-input), .form label {
+    transition: color .2s, background-color .2s, border-color .2s, box-shadow .2s;
+  }
+  .form :global(.contact-input):enabled:hover:not(:focus) { border-color: #93c6ec; }
+  .form button[type="submit"]:enabled:is(:hover, :focus-visible) {
+    background: #0064b7;
+    transform: translateY(-2px);
+    box-shadow: 0 9px 22px #0071c838;
+  }
+  .form button[type="submit"]:enabled:active { transform: translateY(0); }
+  .form button :global(.arrow-accent) { transition: transform .24s; }
+  .form button:hover :global(.arrow-accent) { transform: translateX(4px); }
+  .form button:disabled::before { animation: turn .8s linear infinite; }
+  .form :global(.contact-form-error), .form :global(.contact-form-success) {
+    animation: reveal .32s ease-out;
+  }
+  .form :global(.contact-form-success) svg {
+    animation: checkIn .46s .08s backwards;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .form button, .form button::after, .form :global(.contact-input) { transition: none; }
+}
+@keyframes sweep {
+  0% { stroke-dashoffset: 20; opacity: 0; }
+  15%, 70% { opacity: 1; }
+  90%, 100% { stroke-dashoffset: -145; opacity: 0; }
+}
+@keyframes turn { to { transform: rotate(360deg); } }
+@keyframes reveal { from { opacity: 0; transform: translateY(6px); } }
+@keyframes checkIn {
+  from { opacity: 0; transform: scale(.65); }
+  65% { transform: scale(1.12); }
+  to { transform: scale(1); }
+}

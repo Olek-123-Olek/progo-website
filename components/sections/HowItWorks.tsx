@@ -1,41 +1,47 @@
+import loadingImage from "@/public/progo-loading.png";
+import styles from "./HowItWorks.module.css";
+import Image from "next/image";
 import { useTranslations } from "next-intl";
-import { SectionHeader } from "@/components/ui/SectionHeader";
 import { HOW_IT_WORKS_STEPS } from "@/lib/constants";
+import { Icon } from "@/components/ui/Icon";
 
 export function HowItWorks() {
   const t = useTranslations("howItWorks");
 
   return (
-    <section id="how-it-works" className="relative py-24 md:py-32 scroll-mt-24">
-      <div className="absolute inset-0 grid-overlay opacity-30" />
-      <div className="relative mx-auto max-w-7xl px-4 md:px-8">
-        <SectionHeader label={t("label")} title={t("title")} description={t("description")} />
-
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4">
-          {HOW_IT_WORKS_STEPS.map((step, i) => (
-            <div
-              key={step}
-              className="relative animate-fade-in-up"
-              style={{ animationDelay: `${(i + 1) * 120}ms` }}
-            >
-              {i < HOW_IT_WORKS_STEPS.length - 1 && (
-                <div className="hidden lg:block absolute top-8 left-[calc(50%+28px)] w-[calc(100%-56px)] h-px bg-gradient-to-r from-cyan-glow/40 to-cyan-glow/10" />
-              )}
-              <div className="glass-card rounded-2xl p-6 h-full">
-                <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-dim/30 to-cyan-glow/20 border border-cyan-glow/30 text-cyan-glow font-bold text-lg glow-cyan">
-                  {step}
+    <div id="how-it-works" role="region" aria-labelledby="process-title" className="relative scroll-mt-20 bg-white px-5 py-12 text-[#062d52] sm:px-8 lg:py-16">
+      <div className="mx-auto max-w-[1216px]">
+        <p className="text-center text-xs font-bold tracking-[0.13em] text-[#0068bb] uppercase">{t("label")}</p>
+        <h2 id="process-title" className="mt-4 text-center text-[clamp(2rem,4vw,3.5rem)] leading-[1.1] font-bold tracking-[-0.045em]">
+          {t("title")} <span className="inline-block text-[#0073ce]">{t("line")}</span>
+        </h2>
+        <div className="mt-10 grid items-center gap-9 md:grid-cols-[42%_1fr] md:gap-[6%]">
+          <div className="relative mx-auto aspect-[5/6] w-full max-w-[510px] overflow-hidden rounded-[28px] bg-[#edf6ff] shadow-[0_20px_48px_#092f561f]">
+            <Image src={loadingImage.src} alt={t("alt")} fill
+              sizes="(min-width: 1280px) 510px, (min-width: 768px) 40vw, (min-width: 560px) 510px, 92vw"
+              className="object-cover object-[center_45%]" />
+          </div>
+          <ol data-motion-group="" className={styles.steps}>
+            {HOW_IT_WORKS_STEPS.map(step => (
+              <li key={step} className="relative flex gap-4 pb-8 last:pb-0 lg:gap-6 lg:pb-10">
+                {step !== HOW_IT_WORKS_STEPS.length && (
+                  <span aria-hidden="true" className={styles.line + " absolute top-11 bottom-0 left-[21px] w-0.5 bg-[#c4e3fc] lg:top-14 lg:left-[27px]"} />
+                )}
+                <span aria-hidden="true" className={styles.number + " grid size-11 shrink-0 place-items-center rounded-full bg-[#006ecb] text-lg font-bold text-white lg:size-14 lg:text-xl"}>
+                  0{step}
+                </span>
+                <div>
+                  <h3 className="text-lg leading-tight font-semibold tracking-tight lg:text-[22px]">{t("steps." + step + ".title")}</h3>
+                  <p className="mt-2 max-w-[48ch] leading-relaxed text-[#435e78] lg:text-[17px]">{t("steps." + step + ".description")}</p>
                 </div>
-                <h3 className="text-base font-semibold text-text-primary mb-2">
-                  {t(`steps.${step}.title`)}
-                </h3>
-                <p className="text-sm leading-relaxed text-text-secondary">
-                  {t(`steps.${step}.description`)}
-                </p>
-              </div>
-            </div>
-          ))}
+                <span aria-hidden="true" className="mt-0.5 hidden size-6 shrink-0 place-items-center rounded-full bg-[#dcf6ec] text-[#00845c] sm:ml-auto sm:grid">
+                  <Icon name="check" size={16} />
+                </span>
+              </li>
+            ))}
+          </ol>
         </div>
       </div>
-    </section>
+    </div>
   );
 }

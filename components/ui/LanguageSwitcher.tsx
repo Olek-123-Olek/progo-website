@@ -29,15 +29,15 @@ export function LanguageSwitcher() {
   }
 
   return (
-    <div ref={ref} className="relative">
+    <div ref={ref} onKeyDown={e => { if (e.key === "Escape") setOpen(false); }} className="relative">
       <button
         type="button"
         onClick={() => setOpen(!open)}
-        className="flex h-10 items-center gap-2 rounded-lg border border-white/10 bg-navy-900/60 px-3 text-sm text-text-secondary transition-colors hover:border-cyan-glow/30 hover:text-cyan-soft"
+        className="flex h-10 items-center gap-2 rounded-lg cursor-pointer px-1 text-sm font-semibold text-[#082e51] hover:text-[#006ecb]"
         aria-label={tc("language")}
         aria-expanded={open}
       >
-        <svg viewBox="0 0 20 20" className="h-4 w-4 text-cyan-soft" aria-hidden="true">
+        <svg viewBox="0 0 20 20" className="h-4 w-4 text-[#006ecb]" aria-hidden="true">
           <circle cx="10" cy="10" r="8" fill="none" stroke="currentColor" strokeWidth="1.2" />
           <path d="M2 10H18M10 2C12 5 12 15 10 18M10 2C8 5 8 15 10 18" stroke="currentColor" strokeWidth="1" fill="none" />
         </svg>
@@ -48,16 +48,16 @@ export function LanguageSwitcher() {
       </button>
 
       {open && (
-        <div className="absolute right-0 top-full z-50 mt-2 min-w-[160px] overflow-hidden rounded-xl border border-cyan-glow/20 bg-navy-900/95 py-1 shadow-xl backdrop-blur-xl glow-cyan">
+        <div className="absolute right-0 top-full z-50 mt-2 min-w-[160px] overflow-hidden rounded-xl border border-slate-100 bg-white py-1 shadow-xl">
           {locales.map((code) => (
             <button
               key={code}
               type="button"
               onClick={() => selectLanguage(code)}
-              className={`flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-sm transition-colors hover:bg-cyan-glow/10 ${
+              className={`flex w-full items-center justify-between gap-3 px-4 py-2.5 text-left text-sm transition-colors cursor-pointer hover:bg-blue-50 ${
                 code === locale
-                  ? "text-cyan-glow bg-cyan-glow/5"
-                  : "text-text-secondary hover:text-text-primary"
+                  ? "text-blue-700 bg-blue-50"
+                  : "text-slate-700 hover:text-blue-700"
               }`}
             >
               <span>{localeNames[code]}</span>

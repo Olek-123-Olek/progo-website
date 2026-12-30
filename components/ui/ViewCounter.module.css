@@ -1,0 +1,12 @@
+.value {
+  color: #075997;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .value { animation: arrive 560ms ease-out; }
+}
+@keyframes arrive {
+  from { opacity: 0.35; transform: translateY(4px); }
+  45% { color: #0084ed; }
+}

@@ -1,0 +1,19 @@
+.card {
+  scroll-margin-top: clamp(88px, 22svh, 240px);
+}
+.card:target {
+  animation: highlight 2.8s ease-in-out;
+}
+@keyframes highlight {
+  0%, 62% {
+    border-color: #3a9aea;
+    box-shadow: 0 0 0 4px #208cec26, 0 14px 40px #087add30;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card:target {
+    animation: none;
+    border-color: #3a9aea;
+    box-shadow: 0 0 0 3px #208cec26;
+  }
+}
