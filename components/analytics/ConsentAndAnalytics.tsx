@@ -29,7 +29,7 @@ export function ConsentAndAnalytics() {
           <strong className="cookie-banner-title">{t("title")}</strong>
           <p className="cookie-banner-text">
             {t("message")}{" "}
-            <Link href="/privacy" className="cookie-banner-link">
+            <Link prefetch={false} href="/privacy" className="cookie-banner-link">
               {t("privacy")}
             </Link>
           </p>

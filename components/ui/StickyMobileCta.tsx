@@ -4,7 +4,7 @@ import miniRobot from "@/public/progo-tablet-mini.webp";
 import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import Image from "next/image";
-import { Link } from "@/i18n/navigation";
+import { LocalizedLink } from "@/components/ui/LocalizedLink";
 import { Icon } from "@/components/ui/Icon";
 import { LINKS } from "@/lib/constants";
 
@@ -87,7 +87,7 @@ export function StickyMobileCta() {
   const hidden = blocked || readingDown || !consent;
   return (
     <div inert={hidden} className="sticky-mobile-cta" role="region" aria-label={t("ariaLabel")}>
-      <Link prefetch={hidden ? false : null} href={LINKS.startAccess} className="sticky-mobile-cta-inner">
+      <LocalizedLink href={LINKS.startAccess} className="sticky-mobile-cta-inner">
         {pageLoaded || !blocked ? <Image src={miniRobot.src} width={52} height={52} unoptimized alt="" /> : null}
         <span className="sticky-mobile-cta-text">
           <span className="sm:hidden">{t("duration")} <strong className="block text-[#0068bb]">{t("free")}</strong></span>
@@ -98,7 +98,7 @@ export function StickyMobileCta() {
           <span className="hidden min-[360px]:inline">{t("cta")}</span>
           <Icon name="arrow" size={16} className="shrink-0" aria-hidden="true" />
         </span>
-      </Link>
+      </LocalizedLink>
     </div>
   );
 }

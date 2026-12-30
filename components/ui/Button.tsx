@@ -63,7 +63,7 @@ export function Button({
     }
 
     return (
-      <Link href={href as "/"} className={styles}>
+      <Link prefetch={false} href={href as "/"} className={styles}>
         {children}
       </Link>
     );

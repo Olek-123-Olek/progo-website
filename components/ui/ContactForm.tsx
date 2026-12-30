@@ -266,7 +266,7 @@ function ContactFormFields({
         />
         <span>
           {t("privacyPrefix")}{" "}
-          <Link href="/privacy" className="text-cyan-soft hover:underline">
+          <Link prefetch={false} href="/privacy" className="text-cyan-soft hover:underline">
             {t("privacyLink")}
           </Link>{" "}
           {t("privacySuffix")}

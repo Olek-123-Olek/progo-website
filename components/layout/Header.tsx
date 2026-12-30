@@ -42,7 +42,7 @@ export function Header() {
   function item({key, href}: typeof NAV_ITEMS[number] | typeof MAIN_NAV_ITEMS[number]) {
     const current = home && active === href;
     return (
-      <Link key={key} href={"/" + href} onClick={close}
+      <Link prefetch={false} key={key} href={"/" + href} onClick={close}
         aria-current={current ? "location" : undefined}
         className={`block whitespace-nowrap py-3 transition-colors hover:text-[#006dc5] max-[1120px]:aria-[current=location]:text-[#006dc5] ${current ? "text-[#006dc5]" : ""}`}>
         {key === "features" || key === "pricing" || key === "contact" ? labels(key) : t(key)}
@@ -54,7 +54,7 @@ export function Header() {
     <header onKeyDown={e => { if (e.key === "Escape") close(); }}
       className={`fixed inset-x-0 top-0 z-50 border-b border-slate-200/80 text-[#082e51] backdrop-blur-xl transition-shadow ${scrolled ? "bg-white/[0.99] shadow-[0_6px_26px_#052c501a]" : "bg-white"}`}>
       <div className="mx-auto flex h-16 max-w-[1440px] items-center justify-between gap-1 px-2 min-[365px]:px-4 sm:px-8 lg:h-20 xl:px-14">
-        <Link href="/" onClick={close} className="relative block aspect-[800/260] w-[90px] min-[365px]:w-[112px] shrink-0 overflow-hidden mix-blend-multiply sm:w-[146px] xl:w-40">
+        <Link prefetch={false} href="/" onClick={close} className="relative block aspect-[800/260] w-[90px] min-[365px]:w-[112px] shrink-0 overflow-hidden mix-blend-multiply sm:w-[146px] xl:w-40">
           <Image src={logoImage.src} alt="ProGo" width={1024} height={1024} priority unoptimized
             className="absolute top-[-134.6%] left-[-15.5%] w-[128%] max-w-none contrast-[1.05]"
             style={{clipPath:"polygon(12% 34%, 91% 34%, 91% 52%, 39% 52%, 39% 60%, 12% 60%)"}} />

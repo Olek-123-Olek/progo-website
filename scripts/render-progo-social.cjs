@@ -1,4 +1,3 @@
-const sharp=require('sharp'),fs=require('fs')
 const [home,start,privacy]=process.argv.slice(2)
 const labels={
 uk:['Політика|конфіденційності','Вибір|конфіденційності'],
@@ -8,18 +7,26 @@ fr:['Politique de|confidentialité','Choix de|confidentialité'],
 it:['Informativa|sulla privacy','Scelte sulla|privacy'],
 pl:['Polityka|prywatności','Wybory|prywatności']}
 const dir='public/social'
-async function text(str,size,color){
- return sharp({text:{text:'<span foreground="'+color+'">'+str+'</span>',font:'Arial Bold '+size,rgba:true}}).png().toBuffer({resolveWithObject:true})
-}
 async function main(){
- fs.mkdirSync(dir,{recursive:true})
+ const { default: sharp } = await import('sharp')
+ const { mkdir, readFile } = await import('node:fs/promises')
+ const { join } = await import('node:path')
+ const messages = {}
+ for (const locale of Object.keys(labels)) {
+   const file = join(__dirname, '..', 'messages', locale + '.json')
+   messages[locale] = JSON.parse(await readFile(file, 'utf8'))
+ }
+ async function text(str,size,color){
+   return sharp({text:{text:'<span foreground="'+color+'">'+str+'</span>',font:'Arial Bold '+size,rgba:true}}).png().toBuffer({resolveWithObject:true})
+ }
+ await mkdir(dir,{recursive:true})
  const mark=await sharp('public/header-progo.jpg').extract({left:128,top:356,width:250,height:248}).resize(72).png().toBuffer()
  const name=await sharp('public/header-progo.jpg').extract({left:415,top:385,width:501,height:149}).resize(151).png().toBuffer()
  const domain=await text('progo.one',25,'#06477c')
  for(const [kind,path] of Object.entries({home,start,privacy,'privacy-choices':privacy})){
  const bg=await sharp(path).resize(1200,630).png().toBuffer()
  for(const [l,legal] of Object.entries(labels)){
- const {meta,cta}=require('../messages/'+l+'.json')
+ const {meta,cta}=messages[l]
  let lines=kind==='home'?meta.ogTitle.split(/(?<=\.) /):kind==='start'?[cta.title,cta.line]:legal[Number(kind==='privacy-choices')].split('|')
  if(l==='de'&&kind.startsWith('privacy'))lines[0]+='-'
  if(kind==='start' && l==='en')lines[1]='Your first month\nis free.'

@@ -5,7 +5,7 @@ import { localeAlternates } from "./lib/metadata";
 
 const handleLocale = createMiddleware({ ...routing, alternateLinks: false });
 
-export default function middleware(request: NextRequest) {
+export default function proxy(request: NextRequest) {
   const response = handleLocale(request);
   const [, prefix, ...segments] = request.nextUrl.pathname.split("/");
   const locale = locales.find((value) => value === prefix);

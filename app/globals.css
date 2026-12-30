@@ -1523,6 +1523,18 @@ body:has(main.progo-home) .site-backdrop {
    The auto prefix reuses measured heights on subsequent scrolls. */
 @supports (content-visibility: auto) and (contain-intrinsic-block-size: auto 1px) {
   @media screen {
+    /* Content-box estimates only until first layout. The panorama stacks below md. */
+    main.progo-home > #progo-principles {
+      --mobile-height: max(1330px, 100vw + 970px, 160vw + 555px);
+      --tablet-height: calc(20vw + 590px);
+      --desktop-height: min(884px, 30vw + 484px);
+    }
+    main.progo-home > :is(#problem, #why-progo) {
+      --mobile-height: clamp(1010px, 100vw + 640px, 1205px);
+      --tablet-height: 560px;
+      --desktop-height: clamp(560px, 52.5vw - 33.6px, 637.5px);
+      overflow-clip-margin: 48px;
+    }
     main.progo-home > #comparison { --mobile-height: 2090px; --tablet-height: 780px; --desktop-height: 790px; }
     main.progo-home > #solution { --mobile-height: 1200px; --tablet-height: 440px; --desktop-height: 530px; }
     main.progo-home > #how-it-works { --mobile-height: 1080px; --tablet-height: 680px; --desktop-height: 600px; }
@@ -1533,7 +1545,7 @@ body:has(main.progo-home) .site-backdrop {
     main.progo-home > #contact { --mobile-height: 1520px; --tablet-height: 1220px; --desktop-height: 770px; }
     main.progo-home ~ footer { --mobile-height: 683px; --tablet-height: 728px; --desktop-height: 484px; }
 
-    main.progo-home > #comparison,
+    main.progo-home > :is(#progo-principles, #problem, #why-progo, #comparison),
     main.progo-home > #comparison ~ :is(section, #how-it-works),
     main.progo-home ~ footer {
       content-visibility: auto;

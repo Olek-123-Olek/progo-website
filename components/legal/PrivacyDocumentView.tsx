@@ -52,8 +52,8 @@ export function PrivacyDocumentView({
               sizes="(min-width: 1024px) 310px, (min-width: 768px) 26vw, 164px" />
           </div>
           <nav className="privacy-tabs" aria-label={doc.label}>
-            <Link href="/privacy" aria-current={policy ? "page" : undefined}>{t("privacyPolicy")}</Link>
-            <Link href="/privacy-choices" aria-current={!policy ? "page" : undefined}>{t("privacyChoices")}</Link>
+            <Link prefetch={false} href="/privacy" aria-current={policy ? "page" : undefined}>{t("privacyPolicy")}</Link>
+            <Link prefetch={false} href="/privacy-choices" aria-current={!policy ? "page" : undefined}>{t("privacyChoices")}</Link>
           </nav>
           <div className="privacy-layout">
             <PrivacyNavigation key={doc.title} title={doc.tocTitle}
@@ -76,12 +76,12 @@ export function PrivacyDocumentView({
                     {requestLabel}
                   </a>
                   {"privacyChoicesLink" in doc && (
-                    <Link href="/privacy-choices" className="privacy-cta-secondary">
+                    <Link prefetch={false} href="/privacy-choices" className="privacy-cta-secondary">
                       {doc.privacyChoicesLink}
                     </Link>
                   )}
                   {"privacyPolicyLink" in doc && (
-                    <Link href="/privacy" className="privacy-cta-secondary">
+                    <Link prefetch={false} href="/privacy" className="privacy-cta-secondary">
                       {doc.privacyPolicyLink}
                     </Link>
                   )}
@@ -110,11 +110,11 @@ export function PrivacyDocumentView({
               </div>
 
               <div className="mt-12 flex flex-wrap gap-3">
-                <Link href={primaryHref} className="privacy-cta-primary">
+                <Link prefetch={false} href={primaryHref} className="privacy-cta-primary">
                   {primaryLabel}
                 </Link>
                 {secondaryHref && secondaryLabel && (
-                  <Link href={secondaryHref} className="privacy-cta-secondary">
+                  <Link prefetch={false} href={secondaryHref} className="privacy-cta-secondary">
                     {secondaryLabel}
                   </Link>
                 )}
